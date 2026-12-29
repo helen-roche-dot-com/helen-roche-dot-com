@@ -77,7 +77,7 @@
     backdrop-filter: blur(10px);
 
     /* This pseudo-element is 100vw wide, so without this the sticky bar's hit
-           area extends across the full viewport at its own height, above `main`. */
+             area extends across the full viewport at its own height, above `main`. */
     pointer-events: none;
     transform: translateX(-50%);
   }
@@ -100,7 +100,7 @@
     background: var(--primary);
 
     /* Scaled rather than resized so each scroll frame stays on the compositor.
-           Pages with no scroll range keep the 0 width and stay invisible. */
+             Pages with no scroll range keep the 0 width and stay invisible. */
     scale: 0 1;
     transform-origin: left center;
   }

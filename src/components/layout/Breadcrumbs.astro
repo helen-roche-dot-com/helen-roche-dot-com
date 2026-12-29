@@ -24,7 +24,7 @@ const linkClasses = "breadcrumb-link stretched-link"
 const currentClasses = "breadcrumb-current"
 ---
 
-<nav aria-label="Breadcrumb navigation" class={className}>
+<nav aria-label="Breadcrumb navigation" class={className} data-breadcrumbs>
   <ol class="breadcrumb-list">
     <li class="breadcrumb-item">
       <a
@@ -69,6 +69,44 @@ const currentClasses = "breadcrumb-current"
       ))}
   </ol>
 </nav>
+
+<script>
+  import { BLOG_SECTIONS } from "@/lib/blog/sections"
+
+  function updateBreadcrumbs() {
+    const params = new URLSearchParams(window.location.search)
+    const from = params.get("from")
+
+    if (!from) return
+
+    const section = BLOG_SECTIONS[from]
+    if (!section) return
+
+    // Only modify breadcrumbs on individual blog posts
+    if (!window.location.pathname.startsWith("/blog/")) return
+
+    const nav = document.querySelector("[data-breadcrumbs]")
+    if (!nav) return
+
+    const links = nav.querySelectorAll<HTMLAnchorElement>(".breadcrumb-item a")
+
+    const blogLink = Array.from(links).find(
+      (link) => new URL(link.href).pathname.replace(/\/$/, "") === "/blog",
+    )
+
+    if (!blogLink) return
+
+    blogLink.href = section.href
+    blogLink.setAttribute("aria-label", `Navigate to ${section.label}`)
+    blogLink.title = `Go to ${section.label}`
+
+    const label = blogLink.querySelector(".breadcrumb-label")
+    if (label) label.textContent = section.label
+  }
+
+  updateBreadcrumbs()
+  document.addEventListener("astro:page-load", updateBreadcrumbs)
+</script>
 
 <style>
   .breadcrumb-list {

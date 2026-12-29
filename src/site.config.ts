@@ -35,7 +35,7 @@ export const SITE: SiteConfig = {
   },
 
   home: {
-    careerHighlightCount: 4,
+    careerHighlightCount: 0,
     updateCount: 3,
     publicationCount: 3,
   },
@@ -55,7 +55,7 @@ export const PROFILE: ProfileConfig = {
   tagline: "Professor of Modern European Cultural History",
   /* email: "hi@mychiffonn.com", */
   location: "Durham University",
-  pronouns: "they/them",
+  // pronouns: "they/them",
   links: {
     /*  github: "https://github.com/mychiffonn",*/
     website: "https://helenroche.com/",
@@ -70,9 +70,11 @@ export const PROFILE: ProfileConfig = {
 }
 
 export const NAV_LINKS: LinkConfig[] = [
-  { href: "/projects", label: "Projects" },
   { href: "/publications", label: "Publications" },
-  { href: "/teaching", label: "Teaching" },
+  { href: "/talks", label: "Talks" },
+  { href: "/research", label: "Research" },
+  { href: "/outreach", label: "Outreach" },
+  { href: "/news", label: "News" },
   { href: "/blog", label: "Blog" },
 ]
 
@@ -98,10 +100,10 @@ export const PUB_CONFIG: PublicationConfig = {
 }
 
 export const FOOTER: FooterConfig = {
-  credits: true,
-  sourceCode: "https://github.com/mychiffonn/myscholar",
-  sourceContent:
-    "https://github.com/mychiffonn/myscholar/tree/main/src/content",
+  credits: false,
+  // sourceCode: "https://github.com/mychiffonn/myscholar",
+  // sourceContent:
+  //   "https://github.com/mychiffonn/myscholar/tree/main/src/content",
   footerLinks: [],
 }
 

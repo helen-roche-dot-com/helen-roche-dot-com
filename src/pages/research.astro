@@ -1,0 +1,13 @@
+---
+import Layout from "@/layouts/Layout.astro"
+import TaggedBlogPosts from "@/components/blog/TaggedBlogPosts.astro"
+---
+
+<Layout
+  title="Research"
+  breadcrumbs={[
+    { label: "Research", href: "/research" },
+  ]}
+>
+  <TaggedBlogPosts tag="research" from="research" />
+</Layout>

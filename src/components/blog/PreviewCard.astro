@@ -16,15 +16,16 @@ import PostMetadata from "@/components/blog/PostMetadata.astro"
 
 interface Props {
   metadata: PostMeta
+  from?: string
 }
 
-const { metadata } = Astro.props
+const { metadata, from } = Astro.props
 const tags = metadata.tags
 const hasBadges = metadata.stage || (tags && tags.length > 0)
 ---
 
 <Card
-  href={`/blog/${metadata.id}`}
+  href={`/blog/${metadata.id}${from ? `?from=${encodeURIComponent(from)}` : ""}`}
   label={`Post: ${metadata.title}`}
   class="preview-card"
   data-has-image={metadata.image ? "true" : "false"}

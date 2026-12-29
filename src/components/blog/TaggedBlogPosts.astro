@@ -1,0 +1,28 @@
+---
+import { PostManager } from "@/lib/blog"
+import PostList from "@/components/blog/PostList.astro"
+
+interface Props {
+  tag: string
+  from?: string
+}
+
+const { tag, from } = Astro.props
+
+const postManager = PostManager.getInstance()
+
+const allPosts = await postManager.getMainPosts()
+
+const matchingPosts = allPosts.filter((post) =>
+  post.data.tags?.some(
+    (t: string) =>
+      t.toLowerCase().replace(/^#/, "") === tag.toLowerCase().replace(/^#/, ""),
+  ),
+)
+
+const posts = await Promise.all(
+  matchingPosts.map((post) => postManager.getMetadata(post.id)),
+)
+---
+
+<PostList posts={posts} from={from} />
