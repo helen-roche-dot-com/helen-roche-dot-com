@@ -116,4 +116,56 @@ const experience = defineCollection({
   }),
 })
 
-export const collections = { blog, experience, people, projects, updates }
+const publications = defineCollection({
+  loader: glob({
+    base: "./src/content/publications",
+    pattern: "**/*.md",
+  }),
+
+  schema: z.object({
+    // Core bibliographic information
+    title: z.string().min(1),
+    authors: z.array(z.string()).min(1),
+    year: z.number().int().min(1800).max(2100),
+
+    // Publication classification
+    type: z.enum([
+      "authored-book",
+      "edited-book",
+      "book-chapter",
+      "journal-article",
+    ]),
+
+    // Publication details
+    publisher: z.string().optional(),
+    journal: z.string().optional(),
+    booktitle: z.string().optional(),
+    editors: z.array(z.string()).optional(),
+
+    volume: z.string().optional(),
+    issue: z.string().optional(),
+    pages: z.string().optional(),
+
+    // Identifiers
+    doi: z.string().optional(),
+    isbn: z.string().optional(),
+
+    // External links
+    repositoryUrl: z.url().optional(),
+    url: z.url().optional(),
+    pdfUrl: z.url().optional(),
+
+    // Additional information
+    abstract: z.string().optional(),
+    selected: z.boolean().default(false),
+  }),
+})
+
+export const collections = {
+  blog,
+  experience,
+  people,
+  projects,
+  updates,
+  publications,
+}

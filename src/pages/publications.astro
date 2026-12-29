@@ -1,6 +1,4 @@
 ---
-import type { ProcessedPublication } from "@/types"
-
 import { PROFILE } from "@site-config"
 import { formatCount } from "@/lib/plural"
 import { loadAllPublications } from "@/lib/publications/loader"
@@ -128,7 +126,7 @@ const equalContributionNote = [
   <div data-pub-view="relevance">
     {allPublicationsFlat.length > 0 ? (
         <CardGroup>
-          {allPublicationsFlat.map((pub: ProcessedPublication) => (
+          {allPublicationsFlat.map((pub) => (
             <PubCard pub={pub} />
           ))}
         </CardGroup>
@@ -147,7 +145,7 @@ const equalContributionNote = [
           <div data-pub-year-section={year}>
             <Section title={year.toString()}>
               <CardGroup>
-                {publicationsByYear[year].map((pub: ProcessedPublication) => (
+                {publicationsByYear[year].map((pub) => (
                   <PubCard pub={pub} />
                 ))}
               </CardGroup>

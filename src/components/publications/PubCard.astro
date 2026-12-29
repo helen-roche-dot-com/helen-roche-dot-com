@@ -1,12 +1,10 @@
 ---
-import type { ProcessedPublication } from "@/types"
+import type { CollectionEntry } from "astro:content"
 
 import { slugify } from "@/lib/string-manipulation"
 import Button from "@/components/base/Button.astro"
-import CopyButton from "@/components/base/CopyButton.astro"
 import Icon from "@/components/base/Icon.astro"
 import Link from "@/components/base/Link.astro"
-import TaxonomyChip from "@/components/base/TaxonomyChip.astro"
 import Card from "@/components/base/card/Card.astro"
 import CardContent from "@/components/base/card/CardContent.astro"
 import CardFooter from "@/components/base/card/CardFooter.astro"
@@ -14,140 +12,104 @@ import CardHeader from "@/components/base/card/CardHeader.astro"
 import CardTitle from "@/components/base/card/CardTitle.astro"
 
 interface Props {
-  pub: ProcessedPublication
-  filterableTags?: boolean
+  pub: CollectionEntry<"publications">
 }
 
-const { pub, filterableTags = true } = Astro.props
-const hiddenAuthorsId = `publication-${slugify(pub.title)}-${pub.year ?? "unknown"}-authors`
+const { pub } = Astro.props
+const publication = pub.data
+const publicationTypeLabels = {
+  "authored-book": "Authored book",
+  "edited-book": "Edited book",
+  "book-chapter": "Book chapter",
+  "journal-article": "Journal article",
+}
+
+const publicationType = publicationTypeLabels[publication.type]
 ---
 
 <Card
-  selected={pub.selected}
+  selected={publication.selected}
   class="publication-card"
-  data-pub-year={pub.year ?? ""}
-  data-pub-selected={pub.selected ? "true" : "false"}
-  data-pub-author-position={pub.authorPosition ?? Infinity}
-  data-pub-keywords={pub.expandedKeywords?.map((k) => slugify(k)).join(",") ?? ""}
-  data-has-image={pub.image ? "true" : undefined}
+  data-pub-year={publication.year}
+  data-pub-selected={publication.selected ? "true" : "false"}
 >
-  {pub.image && (
-      <div class="publication-media">
-        <img
-          src={pub.image}
-          alt={pub.imageAlt ?? `Visual summary for “${pub.title}”`}
-          width="1200"
-          height="720"
-          loading="lazy"
-          decoding="async"
-        />
-      </div>
-    )}
-
   <div class="publication-body">
     <CardHeader>
-      {pub.award && <span class="publication-award">🏆 {pub.award}</span>}
-      {pub.mainUrl ? (
-          <CardTitle>
-            <Link href={pub.mainUrl} external underline>{pub.title}</Link>
-          </CardTitle>
+      <span class="publication-type">
+        {publicationType}
+      </span>
+
+      <CardTitle>
+        {publication.url || publication.repositoryUrl ? (
+          <Link
+            href={publication.url || publication.repositoryUrl!}
+            external
+            underline
+          >
+            {publication.title}
+          </Link>
         ) : (
-          <CardTitle>{pub.title}</CardTitle>
+          publication.title
         )}
+      </CardTitle>
     </CardHeader>
 
     <CardContent>
       <div class="bibliography-authors">
-        <span set:html={pub.authorData.displayFirstAuthors} />
-        {pub.authorData.hasMore && (
-            <>
-              <button
-                class="author-toggle"
-                data-show-label={`...and ${pub.authorData.hiddenCount} more authors...`}
-                data-hide-label={`...hide ${pub.authorData.hiddenCount} authors...`}
-                aria-expanded="false"
-                aria-controls={hiddenAuthorsId}
-                aria-label={`Show ${pub.authorData.hiddenCount} hidden authors`}
-              >
-                ...and {pub.authorData.hiddenCount} more authors...
-              </button>
-              <span
-                id={hiddenAuthorsId}
-                class="hidden-authors"
-                hidden
-                set:html={` ${pub.authorData.hiddenAuthors}`}
-              />
-            </>
-          )}
-        {pub.authorData.displayLastAuthors && pub.authorData.hasMore && (
-            <span>
-              ,
-              <span set:html={pub.authorData.displayLastAuthors} />
-            </span>
-          )}
+        {publication.authors.join(", ")}
       </div>
 
-      {(pub.publisher || pub.year) && (
-          <div class="bibliography-details">
-            {pub.publisher && (
-              <span class="publication-publisher">{pub.publisher}</span>
-            )}
-            {pub.publisher && pub.year && <span> • </span>}
-            {pub.year && <span>{pub.year}</span>}
-          </div>
+      <div class="bibliography-details">
+        {publication.journal ||
+          publication.booktitle ||
+          publication.publisher}
+
+        {publication.year && (
+          <span> • {publication.year}</span>
         )}
+      </div>
     </CardContent>
 
     <CardFooter class="publication-actions">
-      {pub.abstract && (
-          <details
-            class="publication-abstract"
-            data-disclosure
-            data-disclosure-rotation="quarter"
-          >
-            <Button as="summary" variant="accent-outline" class="abstract-summary">
-              <span data-disclosure-chevron>
-                <Icon name="right" aria-hidden="true" />
-              </span>
-              <span>Abstract</span>
-            </Button>
-            <div class="abstract-reveal">
-              <div class="abstract-content">{pub.abstract}</div>
-            </div>
-          </details>
-        )}
-
-      <CopyButton
-        text={pub.bibtex}
-        label="BibTeX"
-        title={`Copy BibTeX for “${pub.title}”`}
-        variant="accent-outline"
-      />
-
-      {pub.links.map(({ href, icon, label }) => (
-          <Button href={href} external variant="accent-outline">
-            <Icon name={icon} />
-            <span>{label}</span>
-          </Button>
-        ))}
-    </CardFooter>
-
-    {pub.keywords && pub.keywords.length > 0 && (
-        <CardFooter class="publication-tags">
-          {pub.keywords.map((keyword: string) =>
-            filterableTags ? (
-              <TaxonomyChip
-                label={keyword}
-                data-pub-tag={slugify(keyword)}
-                aria-pressed="false"
-                aria-label={`Filter publications by ${keyword}`}
-              />
-            ) : (
-              <TaxonomyChip label={keyword} static />
-            ),
-          )}
-        </CardFooter>
+      {publication.abstract && (
+        <details class="publication-abstract">
+          <summary>Abstract</summary>
+          <div class="abstract-content">
+            {publication.abstract}
+          </div>
+        </details>
       )}
+
+      {publication.doi && (
+        <Button
+          href={`https://doi.org/${publication.doi.replace(/^https?:\/\/doi\.org\//, "")}`}
+          external
+          variant="accent-outline"
+        >
+          DOI
+        </Button>
+      )}
+
+      {publication.repositoryUrl && (
+        <Button
+          href={publication.repositoryUrl}
+          external
+          variant="accent-outline"
+        >
+          Repository
+        </Button>
+      )}
+
+      {publication.pdfUrl && (
+        <Button
+          href={publication.pdfUrl}
+          external
+          variant="accent-outline"
+        >
+          PDF
+        </Button>
+      )}
+    </CardFooter>
   </div>
 </Card>
 
@@ -163,6 +125,12 @@ const hiddenAuthorsId = `publication-${slugify(pub.title)}-${pub.year ?? "unknow
   .publication-card {
     --card-padding: var(--space-xs) var(--space-s);
     --card-gap: var(--space-2xs);
+  }
+
+  .publication-type {
+    color: var(--muted-foreground);
+    font-size: var(--step--1);
+    font-weight: var(--font-weight-semibold);
   }
 
   .publication-body {
@@ -340,41 +308,3 @@ const hiddenAuthorsId = `publication-${slugify(pub.title)}-${pub.year ?? "unknow
     }
   }
 </style>
-<script>
-  function initializeAuthorToggles() {
-    const authorToggles = document.querySelectorAll(".author-toggle")
-
-    authorToggles.forEach((toggle) => {
-      const button = toggle as HTMLButtonElement
-
-      // Skip if already initialized
-      if (button.dataset.initialized === "true") return
-      button.dataset.initialized = "true"
-
-      button.addEventListener("click", (e) => {
-        e.preventDefault()
-        const hiddenAuthors = button.nextElementSibling as HTMLElement | null
-        if (!hiddenAuthors) return
-
-        const isExpanded = button.getAttribute("aria-expanded") === "true"
-        const nextExpanded = !isExpanded
-
-        hiddenAuthors.hidden = !nextExpanded
-        button.setAttribute("aria-expanded", String(nextExpanded))
-        button.setAttribute(
-          "aria-label",
-          nextExpanded
-            ? button.dataset.hideLabel || "Hide authors"
-            : button.dataset.showLabel || "Show authors",
-        )
-        button.textContent = nextExpanded
-          ? button.dataset.hideLabel || "Hide authors"
-          : button.dataset.showLabel || "Show authors"
-      })
-    })
-  }
-
-  // Re-initialize on Astro page navigation
-  document.addEventListener("astro:page-load", initializeAuthorToggles)
-  document.addEventListener("astro:after-swap", initializeAuthorToggles)
-</script>

@@ -12,94 +12,48 @@ import {
   sortPublications,
   sortPublicationsByRelevance,
 } from "./utils"
-import bibContent from "/src/content/publications/main.bib?raw"
+
+import { getCollection } from "astro:content"
 
 /**
- * Load and process all publications grouped by year
- * @returns Object with publications grouped by year and years array
+ * Load all publications from the Astro content collection.
  */
 export async function loadAllPublications() {
-  try {
-    const allPublications = parseBibTeX(bibContent)
-    const sorted = sortPublications(allPublications, PUB_CONFIG)
+  const entries = await getCollection("publications")
 
-    const processedPublicationsByYear: Record<string, any[]> = {}
-    const yearsSet = new Set<number>()
-    const keywordCounts = new Map<string, number>()
+  const sorted = entries.sort((a, b) => b.data.year - a.data.year)
 
-    for (const pub of sorted) {
-      const year = pub.year || 0
-      const yearStr = year.toString()
+  const publicationsByYear: Record<string, typeof entries> = {}
 
-      if (!processedPublicationsByYear[yearStr]) {
-        processedPublicationsByYear[yearStr] = []
-      }
+  for (const publication of sorted) {
+    const year = publication.data.year.toString()
 
-      processedPublicationsByYear[yearStr].push(
-        getPublicationData(pub, PUB_CONFIG),
-      )
-      yearsSet.add(year)
-
-      const expandedKeywords = expandHierarchicalKeywords(
-        parsePublicationKeywords(pub.keywords),
-      )
-      for (const kw of expandedKeywords) {
-        keywordCounts.set(kw, (keywordCounts.get(kw) || 0) + 1)
-      }
+    if (!publicationsByYear[year]) {
+      publicationsByYear[year] = []
     }
 
-    const years = Array.from(yearsSet).sort((a, b) => b - a)
+    publicationsByYear[year].push(publication)
+  }
 
-    // Flat list sorted by relevance
-    const relevanceSorted = sortPublicationsByRelevance(
-      allPublications,
-      PUB_CONFIG,
-    )
-    const allPublicationsFlat = relevanceSorted.map((pub) =>
-      getPublicationData(pub, PUB_CONFIG),
-    )
+  const years = Object.keys(publicationsByYear)
+    .map(Number)
+    .sort((a, b) => b - a)
 
-    // Sort keywords by count (descending) then name (ascending), like blog tags
-    const allKeywords = [...keywordCounts.entries()]
-      .map(([keyword, count]) => ({ keyword, count }))
-      .sort((a, b) => {
-        const countDiff = b.count - a.count
-        return countDiff !== 0 ? countDiff : a.keyword.localeCompare(b.keyword)
-      })
-
-    return {
-      publicationsByYear: processedPublicationsByYear,
-      years,
-      allPublicationsFlat,
-      allKeywords,
-    }
-  } catch (error) {
-    console.error("Error loading publications:", error)
-    return {
-      publicationsByYear: {},
-      years: [],
-      allPublicationsFlat: [],
-      allKeywords: [] as { keyword: string; count: number }[],
-    }
+  return {
+    publicationsByYear,
+    years,
+    allPublicationsFlat: sorted,
+    allKeywords: [],
   }
 }
 
 /**
- * Load and process selected publications sorted by year
- * @returns Array of selected publications
+ * Load selected publications from the Astro content collection.
  */
 export async function loadSelectedPublications() {
-  try {
-    const allPublications = parseBibTeX(bibContent)
-    const selectedPublications = getSelectedPublications(allPublications)
-    const sortedPublications = sortPublications(
-      selectedPublications,
-      PUB_CONFIG,
-    )
+  const entries = await getCollection("publications")
 
-    return sortedPublications.map((pub) => getPublicationData(pub, PUB_CONFIG))
-  } catch (error) {
-    console.error("Error loading selected publications:", error)
-    return []
-  }
+  return entries
+    .filter((publication) => publication.data.selected)
+    .sort((a, b) => b.data.year - a.data.year)
 }
