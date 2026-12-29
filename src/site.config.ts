@@ -11,7 +11,7 @@ export const SITE: SiteConfig = {
   description:
     "Research in computational social science, open methods, and responsible computing.",
   href: "https://myscholar.pages.dev",
-  author: "Alex Morgan",
+  author: "Helen Roche",
   dir: "ltr",
   defaultPageImage: "/img/social-preview.png",
   defaultPostImage: "/img/social-preview.png",
