@@ -1,17 +1,6 @@
 /**
  * Publication loading and processing utilities
  */
-import { PUB_CONFIG } from "@site-config"
-
-import {
-  expandHierarchicalKeywords,
-  getPublicationData,
-  getSelectedPublications,
-  parseBibTeX,
-  parsePublicationKeywords,
-  sortPublications,
-  sortPublicationsByRelevance,
-} from "./utils"
 
 import { getCollection } from "astro:content"
 

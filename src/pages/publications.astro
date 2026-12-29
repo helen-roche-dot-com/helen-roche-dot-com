@@ -2,12 +2,10 @@
 import { PROFILE } from "@site-config"
 import { formatCount } from "@/lib/plural"
 import { loadAllPublications } from "@/lib/publications/loader"
-import { slugify } from "@/lib/string-manipulation"
 import CommonLayout from "@/layouts/CommonLayout.astro"
 import Dropdown from "@/components/base/Dropdown.astro"
 import Icon from "@/components/base/Icon.astro"
 import Link from "@/components/base/Link.astro"
-import TaxonomyChip from "@/components/base/TaxonomyChip.astro"
 import CardGroup from "@/components/base/card/CardGroup.astro"
 import Section from "@/components/layout/Section.astro"
 import PubCard from "@/components/publications/PubCard.astro"
@@ -19,16 +17,8 @@ const ggScholarUrl =
     ? PROFILE.links.googleScholar?.href
     : PROFILE.links.googleScholar
 
-const { publicationsByYear, years, allPublicationsFlat, allKeywords } =
+const { publicationsByYear, years, allPublicationsFlat } =
   await loadAllPublications()
-
-const equalContributionNote = [
-  ...new Set(
-    allPublicationsFlat.flatMap((pub) =>
-      pub.equalContributionNote ? pub.equalContributionNote.split(". ") : [],
-    ),
-  ),
-].join(". ")
 ---
 
 <CommonLayout
@@ -83,43 +73,6 @@ const equalContributionNote = [
         </button>
       </Dropdown>
     </div>
-
-    {allKeywords.length > 0 && (
-        <div
-          class="chip-filter-bar"
-          role="group"
-          aria-label="Filter publications by tag"
-        >
-          {allKeywords.map(({ keyword, count }) => (
-            <TaxonomyChip
-              label={keyword}
-              count={count}
-              countNoun="publication"
-              data-pub-tag-filter={slugify(keyword)}
-              aria-pressed="false"
-              aria-label={`Filter publications by ${keyword}; ${formatCount(count, "publication")}`}
-            />
-          ))}
-          <span class="chip-active-filter" data-active-filter hidden>
-            <TaxonomyChip
-              label="Clear"
-              prefix="×"
-              tone="destructive"
-              data-clear-filter
-              aria-label="Clear publication filter"
-            />
-          </span>
-          <span
-            class="sr-only"
-            aria-live="polite"
-            aria-atomic="true"
-            data-publication-filter-status
-          />
-        </div>
-      )}
-    {equalContributionNote && (
-        <p class="equal-contribution-note" set:html={equalContributionNote} />
-      )}
   </div>
 
   <!-- Relevance view (default visible) -->

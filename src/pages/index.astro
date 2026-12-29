@@ -72,7 +72,7 @@ const recentPostsMetadata = await Promise.all(
       <Section title="Selected publications" moreLink="/publications">
         <CardGroup class="selected-publications">
           {selectedPublications.map((pub) => (
-            <PubCard pub={pub} filterableTags={false} />
+            <PubCard pub={pub} />
           ))}
         </CardGroup>
       </Section>

@@ -1,9 +1,7 @@
 ---
 import type { CollectionEntry } from "astro:content"
 
-import { slugify } from "@/lib/string-manipulation"
 import Button from "@/components/base/Button.astro"
-import Icon from "@/components/base/Icon.astro"
 import Link from "@/components/base/Link.astro"
 import Card from "@/components/base/card/Card.astro"
 import CardContent from "@/components/base/card/CardContent.astro"
@@ -115,13 +113,13 @@ const publicationType = publicationTypeLabels[publication.type]
 
 <style>
   /* Card height comes from the stacked blocks, not the prose: trim the block
-     gaps and the vertical padding, and leave every line-height alone so the
-     wrapped author list keeps its 1.5 leading. Inline padding stays at
-     --space-s so the card doesn't tighten sideways too.
+       gaps and the vertical padding, and leave every line-height alone so the
+       wrapped author list keeps its 1.5 leading. Inline padding stays at
+       --space-s so the card doesn't tighten sideways too.
 
-     Astro's scope attribute lands on the Card root too, so this compiles to
-     .publication-card[data-astro-cid-…] and outranks the base [data-slot=card]
-     rule on specificity — no :global or stylesheet-order luck needed. */
+       Astro's scope attribute lands on the Card root too, so this compiles to
+       .publication-card[data-astro-cid-…] and outranks the base [data-slot=card]
+       rule on specificity — no :global or stylesheet-order luck needed. */
   .publication-card {
     --card-padding: var(--space-xs) var(--space-s);
     --card-gap: var(--space-2xs);
@@ -142,8 +140,8 @@ const publicationType = publicationTypeLabels[publication.type]
   }
 
   /* Authors and the venue • year line are one citation block; pulling them
-     closer separates them from the actions below more clearly than the
-     uniform gap did. */
+       closer separates them from the actions below more clearly than the
+       uniform gap did. */
   .publication-body [data-slot="card-content"] {
     gap: var(--space-3xs);
   }
@@ -198,10 +196,10 @@ const publicationType = publicationTypeLabels[publication.type]
   }
 
   /* The animated background underline can resolve an inline heading link's
-     width against the whole line box. Use the native decoration here so the
-     hover stroke follows the title text instead of stretching across the
-     card. Keep the selected-card emphasis on the link itself, since it no
-     longer inherits the heading color reliably across browsers. */
+       width against the whole line box. Use the native decoration here so the
+       hover stroke follows the title text instead of stretching across the
+       card. Keep the selected-card emphasis on the link itself, since it no
+       longer inherits the heading color reliably across browsers. */
   .publication-card [data-slot="card-title"] a {
     --underline-wipe: none;
     background-image: none;
@@ -288,7 +286,7 @@ const publicationType = publicationTypeLabels[publication.type]
   }
 
   /* The only :global that has to stay: .author-highlight is injected through
-     set:html at runtime, so it never receives a scope attribute. */
+       set:html at runtime, so it never receives a scope attribute. */
   .bibliography-authors :global(.author-highlight) {
     color: var(--primary);
     font-weight: 700;
