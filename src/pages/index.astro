@@ -15,19 +15,12 @@ import PubCard from "@/components/publications/PubCard.astro"
 import ExperienceTimeline from "@/components/timeline/ExperienceTimeline.astro"
 import UpdatesInline from "@/components/timeline/UpdatesInline.astro"
 
-import {
-  Content as MiscContent,
-  rawContent as miscRaw,
-} from "@/content/misc.md"
-import {
-  Content as ServicesContent,
-  rawContent as servicesRaw,
-} from "@/content/services.md"
-
 import "@/styles/callout.css"
 
+/*
 const hasServices = servicesRaw().trim().length > 0
 const hasMisc = miscRaw().trim().length > 0
+*/
 
 const {
   home: { careerHighlightCount, updateCount, publicationCount },
@@ -105,22 +98,6 @@ const recentPostsMetadata = await Promise.all(
             Browse by tags <span aria-hidden="true">&rarr;</span>
           </Button>
         </div>
-      </Section>
-    )}
-
-  {hasServices && (
-      <Section title="Services">
-        <prose-content>
-          <ServicesContent />
-        </prose-content>
-      </Section>
-    )}
-
-  {hasMisc && (
-      <Section title="Miscellaneous">
-        <prose-content>
-          <MiscContent />
-        </prose-content>
       </Section>
     )}
 </Layout>

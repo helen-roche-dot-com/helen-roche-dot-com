@@ -36,7 +36,7 @@ export const SITE: SiteConfig = {
 
   home: {
     careerHighlightCount: 0,
-    updateCount: 3,
+    updateCount: 0,
     publicationCount: 3,
   },
 
