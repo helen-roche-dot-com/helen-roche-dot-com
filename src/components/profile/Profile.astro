@@ -6,7 +6,7 @@ import Badge from "@/components/base/Badge.astro"
 import Icon from "@/components/base/Icon.astro"
 import avatar from "@/assets/avatar.png"
 
-import EmailLink from "./EmailLink.astro"
+/* import EmailLink from "./EmailLink.astro" */
 import Pronunciation from "./Pronunciation.astro"
 import ProfileLinks from "./ProfileLinks.astro"
 import { getProfileLinkPlacement } from "./helper"
@@ -52,8 +52,6 @@ const aboutLinks = getProfileLinkPlacement("about")
       </div>
 
       <div class="profile-meta">
-        <EmailLink email={profile.email} />
-
         {profile.phone && (
             <span class="profile-contact-item">
               <Icon name="mingcute:phone-line" />
@@ -108,8 +106,8 @@ const aboutLinks = getProfileLinkPlacement("about")
   }
 
   /* Contact details and the pronunciation trigger share one wrapping row.
-       The guide is a tooltip now rather than an inline panel, so nothing in
-       this row changes height when it opens and the items can sit centred. */
+         The guide is a tooltip now rather than an inline panel, so nothing in
+         this row changes height when it opens and the items can sit centred. */
   .profile-meta {
     display: flex;
     flex-wrap: wrap;

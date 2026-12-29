@@ -176,7 +176,7 @@ export const ProfileConfigSchema = z.object({
    */
   tagline: z.string().max(50),
   /** required: Main email address */
-  email: z.email(),
+  email: z.email().optional(),
   /** optional: Geographic location (city, state, country) */
   location: z.string().max(50).optional(),
   /** Phone number, accepting international format */

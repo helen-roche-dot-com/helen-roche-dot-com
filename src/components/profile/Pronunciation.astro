@@ -139,7 +139,7 @@ const tooltipId = "pronunciation-guide"
 
 <script>
   /* Delegated so the control keeps working after a view transition swaps the
-       page without re-running component setup. */
+         page without re-running component setup. */
   document.addEventListener("click", (event) => {
     const trigger = (event.target as Element).closest(
       "[data-pronunciation-play]",
@@ -153,7 +153,7 @@ const tooltipId = "pronunciation-guide"
 
     audio.currentTime = 0
     /* Playback rejects when the file is missing or the browser blocks it;
-         neither is worth an unhandled rejection in the console. */
+           neither is worth an unhandled rejection in the console. */
     audio.play().catch(() => {})
   })
 </script>
