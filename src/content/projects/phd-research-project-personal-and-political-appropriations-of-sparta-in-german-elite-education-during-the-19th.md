@@ -1,7 +1,6 @@
 ---
 
-title: 'PhD Research Project: Personal and Political Appropriations of Sparta in German Elite Education during the 19th and
-20th Centuries'
+title: 'PhD Research Project: Personal and Political Appropriations of Sparta in German Elite Education during the 19th and 20th Centuries'
 createdAt: '2015-08-10'
 tags:
   - Research
