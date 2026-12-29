@@ -73,7 +73,7 @@ const projects = defineCollection({
   loader: glob({ base: "./src/content/projects", pattern: "**/!(*README).md" }),
   schema: z
     .object({
-      title: z.string().max(75),
+      title: z.string().max(200),
       selected: z.boolean().default(false),
       fromDate: yearMonthDateSchema.optional(),
       toDate: yearMonthDateSchema.optional(),
