@@ -1,13 +1,12 @@
 ---
 
-title: 'IAS Research Development Project: ''"Gaming" History?'''
+title: 'IAS Research Development Project: "Gaming" History?'
 createdAt: '2024-11-27'
 tags:
-
-- Research
-- Work
-  draft: false
-  updatedAt: '2024-11-27'
+  - Research
+  - Work
+draft: false
+updatedAt: '2024-11-27'
 
 ---
 

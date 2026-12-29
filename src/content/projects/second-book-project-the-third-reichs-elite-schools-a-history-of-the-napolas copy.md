@@ -3,11 +3,10 @@
 title: 'Second Book Project: The Third Reich''s Elite Schools - A History of the Napolas'
 createdAt: '2015-08-12'
 tags:
-
-- Research
-- Work
-  draft: false
-  updatedAt: '2025-07-28'
+  - Research
+  - Work
+draft: false
+updatedAt: '2025-07-28'
 
 ---
 

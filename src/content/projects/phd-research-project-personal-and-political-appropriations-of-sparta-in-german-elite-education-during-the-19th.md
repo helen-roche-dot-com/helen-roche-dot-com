@@ -4,11 +4,10 @@ title: 'PhD Research Project: Personal and Political Appropriations of Sparta in
 20th Centuries'
 createdAt: '2015-08-10'
 tags:
-
-- Research
-- Work
-  draft: false
-  updatedAt: '2021-11-02'
+  - Research
+  - Work
+draft: false
+updatedAt: '2021-11-02'
 
 ---
 

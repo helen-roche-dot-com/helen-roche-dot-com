@@ -1,13 +1,12 @@
 ---
 
-title: 'IAS Major Project: ''Abusing Antiquity? Classics and the Contemporary Far Right'''
+title: 'IAS Major Project: Abusing Antiquity? Classics and the Contemporary Far Right'
 createdAt: '2024-05-09'
 tags:
-
-- Research
-- Work
-  draft: false
-  updatedAt: '2025-07-29'
+  - Research
+  - Work
+draft: false
+updatedAt: '2025-07-29'
 
 ---
 
