@@ -15,7 +15,6 @@ import { normalizeHeadings } from "./src/plugins/satteri-normalize-headings"
 
 export default defineConfig({
   site: "https://helen-roche-dot-com.github.io",
-  base: "/helen-roche-dot-com",
   compressHTML: true,
   trailingSlash: "never",
   output: "static",
