@@ -20,4 +20,4 @@ The lecture also attracted attention in the local media, gaining coverage in the
 
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2016/11/Screen-Shot-2016-10-23-at-12.58.38.jpg)
+![](/wp-content/uploads/2016/11/Screen-Shot-2016-10-23-at-12.58.38.jpg)

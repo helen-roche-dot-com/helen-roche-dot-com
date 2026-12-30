@@ -28,4 +28,4 @@ An article based on this paper has now been published in [*Nationalsozialismus u
 
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2021/10/52.png)
+![](/wp-content/uploads/2021/10/52.png)

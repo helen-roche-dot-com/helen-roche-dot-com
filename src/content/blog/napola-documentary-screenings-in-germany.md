@@ -20,7 +20,7 @@ The short documentary, which has been created in both English- and German-langua
 ---
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2025/07/image-1024x683.png)
+![](/wp-content/uploads/2025/07/image-1024x683.png)
 
 
 
@@ -39,7 +39,7 @@ Subsequent screenings have now taken place in [Nordhausen Town Hall](https://www
 ---
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2025/07/image-3-768x1024.png)
+![](/wp-content/uploads/2025/07/image-3-768x1024.png)
 
 
 
@@ -58,7 +58,7 @@ At [Reichenau](https://www.zfp-reichenau.de/aktuelles/news/neue-napola-doku-drei
 ---
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2025/07/image-2-1024x422.png)
+![](/wp-content/uploads/2025/07/image-2-1024x422.png)
 
 
 
@@ -73,7 +73,7 @@ At [Reichenau](https://www.zfp-reichenau.de/aktuelles/news/neue-napola-doku-drei
 The events have also been reported in the local press, including articles in *[Baden Online](https://bo.de/wie-die-ns-diktatur-nachwuchs-heranzog-eine-napola-war-auch-in-achern/)*, the *[Acherner Rench-Zeitung](https://bnn.de/mittelbaden/ortenau/achern/auch-in-achern-drillten-die-nazis-ihre-gefolgsleute)* and the *Badische Neueste Nachrichten – Acher- und Bühler Bote* (pictured below).
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2025/07/image-1.png)
+![](/wp-content/uploads/2025/07/image-1.png)
 
 
 
@@ -92,7 +92,7 @@ All of the public events attracted at least 80 audience-members, with almost 150
 ---
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2025/07/IMG_4769-768x1024.jpeg)
+![](/wp-content/uploads/2025/07/IMG_4769-768x1024.jpeg)
 
 
 

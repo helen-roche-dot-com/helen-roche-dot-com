@@ -15,7 +15,7 @@ In 2024-5, Helen collaborated with [Brandenburg's State Centre for Civic Educati
 ---
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2025/05/image-1024x683.png)
+![](/wp-content/uploads/2025/05/image-1024x683.png)
 
 
 
@@ -34,7 +34,7 @@ In collaboration with the Centre's Director Martina Weyrauch and Exhibitions Dir
 ---
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2025/05/BLP_NAPOLA_Einladung_Din-Lang_RZ-WEB-1024x1024.jpg)
+![](/wp-content/uploads/2025/05/BLP_NAPOLA_Einladung_Din-Lang_RZ-WEB-1024x1024.jpg)
 
 
 
@@ -53,7 +53,7 @@ The exhibition was also reported in the [Märkische Allgemeine Zeiutung](https:/
 ---
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2025/05/IMG_0414-1024x768.jpeg)
+![](/wp-content/uploads/2025/05/IMG_0414-1024x768.jpeg)
 
 
 

@@ -25,4 +25,4 @@ An article based on this paper, entitled ['*Blüte und Zerfall*: "Schematic Narr
 
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2021/10/50.jpg)
+![](/wp-content/uploads/2021/10/50.jpg)

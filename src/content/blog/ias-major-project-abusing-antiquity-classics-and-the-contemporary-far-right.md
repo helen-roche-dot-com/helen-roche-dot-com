@@ -55,4 +55,4 @@ Ultimately, we believe that the work to which the project has given rise has the
 ---
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2024/05/12962-•-DU-CB0724896-A3-infographic-Abusing-Antiquity-Snippets-2-pdf-724x1024.jpg)
+![](/wp-content/uploads/2024/05/12962-•-DU-CB0724896-A3-infographic-Abusing-Antiquity-Snippets-2-pdf-724x1024.jpg)

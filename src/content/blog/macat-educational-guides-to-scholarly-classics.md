@@ -16,7 +16,7 @@ Since 2015, Helen has worked with [Macat](https://www.macat.com/), an academic t
 
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2021/10/123.jpg)
+![](/wp-content/uploads/2021/10/123.jpg)
 
 Routledge has now published Helen's first two Macat analyses in their *Macat Library* series - Ian Kershaw's [*The Hitler Myth: Image and Reality in the Third Reich*](https://www.routledge.com/The-Hitler-Myth/Roche/p/book/9781912128563) and Timothy Snyder's [*Bloodlands: Europe between Hitler and Stalin*](https://www.routledge.com/Bloodlands-Europe-Between-Hitler-and-Stalin/Roche/p/book/9781912128976).
 

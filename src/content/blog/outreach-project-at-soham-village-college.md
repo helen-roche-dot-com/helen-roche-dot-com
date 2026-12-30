@@ -16,7 +16,7 @@ Pupils at Soham Village College had recently founded a Classics Society called '
 
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2013/03/Picture-1.png)
+![](/wp-content/uploads/2013/03/Picture-1.png)
 
 Year 9 and GCSE students from SohamYear 9 and GCSE students from Soham Village College take their seats before the lecture, which was held in the school's new state-of-the-art Performing Arts Centre (photo courtesy of Rachel Sinfield).
 
@@ -26,7 +26,7 @@ The idea was not only to widen the horizons of pupils studying Classical Civilis
 
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2013/03/Picture-2.png)
+![](/wp-content/uploads/2013/03/Picture-2.png)
 
 Meeting with the Headmistress of Soham VC, Dr. Carin Taylor (photo courtesy of Jon Stenner).
 
@@ -36,6 +36,6 @@ The leading light behind the event was Rachel Sinfield, Head of Education at the
 
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2013/03/Picture-3.png)
+![](/wp-content/uploads/2013/03/Picture-3.png)
 
 The 'Plato's People' noticeboard in the College main building, complete with announcement of the first event, its protagonist - and, of course, the ubiquitous Russell Crowe… (photo courtesy of Jon Stenner).

@@ -12,4 +12,4 @@ On 11 February 2018, Italian daily paper *Il Manifesto* featured [*Brill's Compa
 
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2021/10/125.png)
+![](/wp-content/uploads/2021/10/125.png)

@@ -60,4 +60,4 @@ A volume entitled [*Früher/später: Zeugnisse in der Zeit*](http://wordpress-mi
 
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2021/10/51.png)
+![](/wp-content/uploads/2021/10/51.png)

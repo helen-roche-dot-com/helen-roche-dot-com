@@ -252,7 +252,7 @@ If we are to unravel the Classicizing contradictions at the heart of contemporar
 
 
 
-**[7]** Brian Zawiski’s open access review for *[The Journal of Classics Teaching](http://wordpress-migration.local/?page_id=6077)* (2023) bears this contention out. Zawiski notes that the book may well be “too dense and scholarly to use in a wholesale manner in the secondary school classroom,” though it will certainly be “of interest to any serious student of ancient Roman history or the reception of ancient Roman symbology in the modern world.”
+**[7]** Brian Zawiski’s open access review for *[The Journal of Classics Teaching](https://doi.org/10.1017/S205863102300048X)* (2023) bears this contention out. Zawiski notes that the book may well be “too dense and scholarly to use in a wholesale manner in the secondary school classroom,” though it will certainly be “of interest to any serious student of ancient Roman history or the reception of ancient Roman symbology in the modern world.”
 
 
 

@@ -19,7 +19,7 @@ The exhibition explored boyhood during the earliest years of the twentieth centu
 In order to illuminate the workings of these bellicose stories on both sides of the Channel, 'Books for Boys' compared literature from England and Germany in comparative perspective. From this point of view, the lionisation of life in the Royal Prussian Cadet Corps peddled by authors such as Johannes van Dewall, Paul von Szczepanski and Ernst von Wildenbruch provide an instructive parallel to English school- and adventure stories of the same period.
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2014/11/Screen-Shot-2014-11-23-at-19.39.26-1024x632.png)
+![](/wp-content/uploads/2014/11/Screen-Shot-2014-11-23-at-19.39.26-1024x632.png)
 
 *Jonathan Long, Professor of German at Durham University and one of the curators of the exhibition, examines the display case containing the cadet-school stories.*
 
@@ -34,6 +34,6 @@ Helen also contributed a short essay, entitled ['*Kadettengeschichten*: Explorin
 
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2013/03/IMG_0352-1024x683.jpg)
+![](/wp-content/uploads/2013/03/IMG_0352-1024x683.jpg)
 
 *The curators, Professor Simon James and Professor Jonathan Long, examine the displays prior to the exhibition opening (photographs courtesy of Julie Biddlecombe-Brown).*

@@ -20,7 +20,7 @@ John Holroyd (*pictured* *below*) summed up the lecture as follows:
 
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2021/10/82.png)
+![](/wp-content/uploads/2021/10/82.png)
 
 
 
@@ -59,6 +59,6 @@ A final note was that out of a class of 25 from Ilfeld, only 2 survived the war.
 The greeting *Heil Hitler* was met by *Gruss Gott* as a response, an illustration of the differences of approach that emerged."
 
 
-![](http://wordpress-migration.local/wp-content/uploads/2015/07/DSCN6386.jpg)
+![](/wp-content/uploads/2015/07/DSCN6386.jpg)
 
 *Helen and Philip James, the outgoing President of the Rotary Club, enjoy the pre-lecture lunch at the Gonville Hotel (photos courtesy of Rob Ransom).*
