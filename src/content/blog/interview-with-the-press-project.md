@@ -6,6 +6,7 @@ tags:
 - News
 draft: false
 updatedAt: '2023-11-23'
+image: '/wp-content/uploads/2023/11/Screenshot-2023-11-22-at-16.03.20.png'
 ---
 
 Helen has recently been interviewed by Konstantinos Poulis of 'The Press Project', a news organisation based in Athens.

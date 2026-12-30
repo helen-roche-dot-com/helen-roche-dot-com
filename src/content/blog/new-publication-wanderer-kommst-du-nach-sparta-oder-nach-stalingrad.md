@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/95.jpg'
 ---
 
 Helen's article ['*Wanderer, kommst du nach Sparta oder nach Stalingrad*? Spartan ideals of self-sacrifice and German military propaganda'](/blog/wanderer-kommst-du-nach-sparta-oder-nach-stalingrad-ancient-ideals-of-self-sacrifice-and-german-military-propaganda) has now been published in a volume entitled *Making Sacrifices: Visions of Sacrifice in European and American Cultures* (*Opfer bringen: Opfervorstellungen in europäischen und amerikanischen Kulturen*), edited by Nicholas Brooks and Gregor Thuswaldner.

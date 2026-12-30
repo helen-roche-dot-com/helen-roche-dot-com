@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/98.jpg'
 ---
 
 Review of [*Contested Commemorations: Republican War Veterans and Weimar Political Culture*](http://www.cambridge.org/gb/academic/subjects/history/military-history/contested-commemorations-republican-war-veterans-and-weimar-political-culture?localeText=United+Kingdom&locale=en_GB&query=&remember_me=on), by Benjamin Ziemann (Cambridge: Cambridge University Press, 2012), in [*The English Historical Review*](https://doi.org/10.1093/ehr/cew274) 131 (553), December 2016, pp. 1569-71.

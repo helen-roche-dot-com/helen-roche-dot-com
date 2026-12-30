@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-08'
+image: '/wp-content/uploads/2021/10/120.png'
 ---
 
 in *[Brill's Companion to the Classics, Fascist Italy and Nazi Germany](/blog/brills-companion-to-the-classics-fascist-italy-and-nazi-germany)*, ed. Helen Roche, Kyriakos Demetriou, Leiden (Brill) 2018, pp. 3-28.

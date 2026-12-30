@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/126.jpg'
 ---
 
 Review of [*Making Prussians, Raising Germans: A Cultural History of Prussian State-Building after Civil War, 1866-1935*](https://www.cambridge.org/gb/academic/subjects/history/european-history-after-1450/making-prussians-raising-germans-cultural-history-prussian-state-building-after-civil-war-18661935?format=PB), by Jasper Heinzen (Cambridge: Cambridge University Press, 2017), in *[German History](https://doi.org/10.1093/gerhis/ghy028)* 35 (3), September 2018, pp. 454-6.

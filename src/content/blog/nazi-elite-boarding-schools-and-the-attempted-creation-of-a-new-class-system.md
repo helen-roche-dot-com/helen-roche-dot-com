@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2023-11-22'
+image: '/wp-content/uploads/2023/11/978-3-030-99041-1.webp'
 ---
 
 in *[Global Perspectives on Boarding Schools in the Nineteenth and Twentieth Centuries](https://doi.org/10.1007/978-3-030-99041-1_4)*, ed. Daniel Gerster, Felicity Jenz, Basingstoke (Palgrave Macmillan), 2022, pp. 79-100.

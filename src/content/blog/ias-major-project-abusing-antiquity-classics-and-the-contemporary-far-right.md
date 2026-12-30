@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2025-07-29'
+image: '/wp-content/uploads/2024/05/Abusing-Antiquity-Final.jpg'
 ---
 
 The rise in visibility of the global far right over the last ten years has led to many scholarly discussions of how extremist narratives are formulated and circulated. This project aimed to interrogate one particular strand within such right-wing narratives: the use of ancient Greece and Rome – a topic which has not yet received comprehensive investigation.

@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/103.jpg'
 ---
 
 An essay by Helen on Hitler's foreign policy, commissioned by Hodder Education, has now appeared in the publisher's new Edexcel-approved A-level textbook, entitled [*History+ for Edexcel A Level: Nationalism, dictatorship and democracy in twentieth-century Europe*](http://www.hoddereducation.co.uk/Product/9781471837630.aspx).

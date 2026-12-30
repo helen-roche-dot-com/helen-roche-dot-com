@@ -5,6 +5,7 @@ tags:
 - Articles
 - Work
 draft: false
+image: '/wp-content/uploads/2025/04/22116249-kopie.jpg'
 ---
 
 *[Fascism: Journal of Comparative Fascist Studies](https://doi.org/10.5117/FASC2025.1.002.ROC)* 14 (1), 5-37 (co-written with Paul Jackson).

@@ -5,6 +5,7 @@ tags:
 - Reviews
 - Work
 draft: false
+image: '/wp-content/uploads/2024/10/th-4268331655.jpg'
 ---
 
 Review of Chiara Bonacchi, *[Heritage and Nationalism: Understanding Populism through Big Data](https://press.uchicago.edu/ucp/books/book/distributed/H/bo156860164.html)* (London: UCL Press, 2022), *[Journal of the Royal Anthropological Institute](https://doi.org/10.1111/1467-9655.14191)* 30 (3), September 2024, 837-8.

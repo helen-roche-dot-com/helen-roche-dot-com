@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/46.png'
 ---
 
 Helen's article, ['*Zwischen Freundschaft und Feindschaft*: Exploring relationships between pupils at the Napolas and British public schoolboys'](/blog/zwischen-freundschaft-und-feindschaft-exploring-relationships-between-pupils-at-the-napolas-and-british-public-schoolboys), has recently been published in the 6th volume of *Angermion: Yearbook for Anglo-German Literary Criticism, Intellectual History and Cultural Transfers / Jahrbuch für britisch-deutsche Kulturbeziehungen*. 

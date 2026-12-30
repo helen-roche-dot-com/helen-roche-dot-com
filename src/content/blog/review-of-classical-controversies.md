@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2024-05-09'
+image: '/wp-content/uploads/2023/11/9789464270365_p0_v1_s1200x630.jpg'
 ---
 
 Review of Kim Beerden and Timo Epping (eds) *[Classical Controversies: Reception of Greco-Roman Antiquity in the Twenty-First Century](https://www.sidestone.com/books/classical-controversies)* (Leiden: Sidestone Press, 2022), *[Journal of Anthropological Research](https://doi.org/10.1086/728349)* 80 (1), Spring 2024, 98-9.

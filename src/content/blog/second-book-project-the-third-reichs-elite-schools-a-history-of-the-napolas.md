@@ -8,6 +8,7 @@ tags:
 draft: false
 updatedAt: '2025-07-28'
 
+image: '/wp-content/uploads/2021/10/89.jpg'
 ---
 
 The _Nationalpolitische Erziehungsanstalten_ (National-Political Education-Institutes), known as Napolas for short, were the most prominent type of elite school in Nazi Germany. Founded in 1933 as a birthday present for Hitler, these boarding-schools, which educated pupils from the age of 10 upwards, were intended to train the future elite of the Third Reich in all walks of life.

@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-10-31'
+image: '/wp-content/uploads/2021/10/62.jpg'
 ---
 
 Review of Moritz Föllmer's [*Individuality and Modernity in Berlin: Self and Society from Weimar to the Wall*](http://www.cambridge.org/gb/academic/subjects/history/twentieth-century-european-history/individuality-and-modernity-berlin-self-and-society-weimar-wall?format=PB) (Cambridge: Cambridge University Press, 2013), published in the Book Reviews section of the [Wiener Library Blog](http://www.wienerlibrary.co.uk/Blog?item=104&returnoffset=0).

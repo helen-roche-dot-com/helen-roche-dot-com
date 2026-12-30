@@ -6,6 +6,7 @@ tags:
 - News
 draft: false
 updatedAt: '2024-10-10'
+image: '/wp-content/uploads/2021/10/9780198726128.jpg'
 ---
 
 Thus far, Helen's second book *[The Third Reich's Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)* has received critical acclaim in thirteen different periodicals, ranging from the *[Frankfurter Allgemeine Zeitung](https://www.faz.net/aktuell/feuilleton/buecher/totale-erziehung-helene-roches-geschichte-der-ns-eliteschulen-18025886.html)* to *[Historical Studies in Education](https://doi.org/10.32316/hse-rhe.vi0.5119).*

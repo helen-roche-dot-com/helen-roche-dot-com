@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/101.jpg'
 ---
 
 Review of Daniel M. Knight, [*History, Time, and Economic Crisis in Central Greece*](http://www.palgrave.com/us/book/9781137501486) (New York: Palgrave Macmillan, 2015) and Sheila Lecoeur, *[Mussolini’s Greek Island: Fascism and the Italian Occupation of Syros in World War II](https://books.google.co.uk/books?id=WUMBAwAAQBAJ&pg=PA30&lpg=PA30&dq=mussolini%27s+greek+island&source=bl&ots=bQef-LP2EU&sig=LWoiOygqGVXJz9TI7ifVst6t1AM&hl=en&sa=X&ved=0ahUKEwic2Ousy-3UAhUoI8AKHSmcAscQ6AEIRzAG#v=onepage&q=mussolini%27s%20greek%20island&f=false)* (London: I.B. Tauris, 2015), in *[Reviews in History](http://www.history.ac.uk/reviews/review/1962).*

@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/115.jpg'
 ---
 
 Review of Johanna Hanink's [*The Classical Debt: Greek Antiquity in an Era of Austerity*](http://www.hup.harvard.edu/catalog.php?isbn=9780674971547) (Cambridge, MA: The Belknap Press of Harvard University Press, 2017), in [*Reviews in History*](http://www.history.ac.uk/reviews/review/2145).

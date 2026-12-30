@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/68.jpg'
 ---
 
 Helen's essay ['*Kadettengeschichten*: Exploring the Prussian cadet-school story'](/blog/kadettengeschichten-exploring-the-prussian-cadet-school-story) has just been published in the catalogue for a new exhibition organised by Durham University's Palace Green Library, entitled *Books for Boys: Literacy, Nation and the First World War*.

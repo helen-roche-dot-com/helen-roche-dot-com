@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/122.jpg'
 ---
 
 Since 2015, Helen has worked with [Macat](https://www.macat.com/), an academic technology start-up which aims to develop critical thinking skills, as well as curating a library of analyses of the world's most influential intellectual works of non-fiction and works of scholarship.

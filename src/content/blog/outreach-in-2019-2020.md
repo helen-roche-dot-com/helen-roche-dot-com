@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/11/DSC_00199284ba7d2ec44a9gf6f531e21a775200%402x.jpg'
 ---
 
 During 2019-2020, the world moved from some semblance of 'normality' to a totally online world, with workshops, public lectures and seminars all being held in virtual form.

@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/28.jpg'
 ---
 
 Helen's article, ['"In Sparta fühlte ich mich wie in einer deutschen Stadt" (Goebbels): The Leaders of the Third Reich and the Spartan Nationalist paradigm'](/blog/in-sparta-fuhlte-ich-mich-wie-in-einer-deutschen-stadt-goebbels-the-leaders-of-the-third-reich-and-the-spartan-nationalist-paradigm) has just been published in a volume entitled *English and German Nationalist and Antisemitic Discourse, 1871-1945*, edited by Felicity Rash, Geraldine Horan and Daniel Wildmann.

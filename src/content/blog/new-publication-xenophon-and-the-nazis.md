@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/59.gif'
 ---
 
 Helen's article ['Xenophon and the Nazis: A case study in the politicisation of Greek thought through educational propaganda'](https://doi.org/10.1093/crj/clv010) has now been published in the January 2016 issue of *Classical Receptions Journal.*

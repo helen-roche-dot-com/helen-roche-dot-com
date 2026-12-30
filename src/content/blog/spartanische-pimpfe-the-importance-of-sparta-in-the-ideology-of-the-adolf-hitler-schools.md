@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-10-31'
+image: '/wp-content/uploads/2021/10/cc7a843acfee564cd7fa07f67171788f.jpg'
 ---
 
 in [*Sparta in Modern Though*t*. Politics, History and Culture*](http://www.classicalpressofwales.co.uk/sparta-modern.htm), ed. Stephen Hodkinson, Ian Macgregor Morris, Swansea (Classical Press of Wales) 2012, pp. 315-42.

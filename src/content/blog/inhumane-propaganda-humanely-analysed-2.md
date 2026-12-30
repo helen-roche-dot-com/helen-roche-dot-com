@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2023-02-23'
+image: '/wp-content/uploads/2021/10/Books-inhunandies.jpg'
 ---
 
 Review of David B. Dennis' [*Inhumanities. Nazi Interpretations of Western Culture*](http://www.cambridge.org/us/academic/subjects/history/twentieth-century-european-history/inhumanities-nazi-interpretations-western-culture) (Cambridge: Cambridge University Press, 2012), in [*Reviews in History*](http://www.history.ac.uk/reviews/review/1535).

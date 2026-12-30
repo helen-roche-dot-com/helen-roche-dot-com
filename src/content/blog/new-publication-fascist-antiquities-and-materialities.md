@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/128.jpg'
 ---
 
 Helen’s guest-edited special issue of [*Fascism: Journal of Comparative Fascist Studies*](https://brill.com/view/journals/fasc/fasc-overview.xml), entitled [‘Fascist Antiquities and Materialities from the Interwar Era to the Present Day’](https://brill.com/view/journals/fasc/8/2/fasc.8.issue-2.xml), has just been published by Brill.

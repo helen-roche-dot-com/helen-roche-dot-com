@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2024-07-12'
+image: '/wp-content/uploads/2021/11/9781350118942.jpg'
 ---
 
 Review of [*The Image of the Soldier in German Culture, 1871-1933*](https://www.bloomsbury.com/uk/image-of-the-soldier-in-german-culture-18711933-9781350118942/) by Paul Fox (London: Bloomsbury, 2018), published in *[Central European History](https://doi.org/10.1017/S0008938920000709)* 53 (3), September 2020, pp. 664-5.

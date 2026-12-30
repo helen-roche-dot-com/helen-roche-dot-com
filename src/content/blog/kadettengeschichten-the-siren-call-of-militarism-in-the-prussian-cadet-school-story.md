@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2025-07-27'
+image: '/wp-content/uploads/2025/07/M-gl-33.gif'
 ---
 
 in *[The German National Imagination from the Early Modern Period to the Present: Cultural Identities in a Changing Landscape. Essays for Joachim Whaley](https://www.mhra.org.uk/publications/German-National-Imagination-from-Early-Modern-Period-to-Present)*, ed. Charlotte Woodford, Anita Bunyan, and Margarete Tiessen, Cambridge (Legenda Press), 2025, pp. 96-112.

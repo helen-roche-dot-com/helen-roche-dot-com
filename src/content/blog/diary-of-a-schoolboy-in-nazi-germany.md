@@ -5,6 +5,7 @@ tags:
 - Articles
 - Work
 draft: false
+image: '/wp-content/uploads/2025/05/191a071b63441004ecf096f5575cc769.webp'
 ---
 
 in *[Miniatures: A Reader in the History of Everyday Life](https://www.exeterpress.co.uk/products/miniatures?variant=43395665920188)*, ed. Kate Ferris, Huw Halstead, Exeter (University of Exeter Press), 2025, pp. 54-65.

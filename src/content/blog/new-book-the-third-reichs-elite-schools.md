@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2022-02-09'
+image: '/wp-content/uploads/2021/10/9780198726128.jpg'
 ---
 
 Helen's second monograph, *[The Third Reich's Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)*, has now been published by Oxford University Press.

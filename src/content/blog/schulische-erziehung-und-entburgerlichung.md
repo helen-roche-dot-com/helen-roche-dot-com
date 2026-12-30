@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2023-11-22'
+image: '/wp-content/uploads/2021/10/127.png'
 ---
 
 in [*Wie bürgerlich war der Nationalsozialismus?*](https://www.wallstein-verlag.de/9783835330887-wie-buergerlich-war-der-nationalsozialismus.html), ed. Norbert Frei, Göttingen (Wallstein), 2018, pp. 154-72.

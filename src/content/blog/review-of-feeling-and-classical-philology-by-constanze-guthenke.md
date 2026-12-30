@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2024-07-12'
+image: '/wp-content/uploads/2023/11/51hUsDbNj6L.jpg'
 ---
 
 Review of Constanze Güthenke, [*Feeling and Classical Philology: Knowing Antiquity in German Scholarship, 1770-1920*](https://www.cambridge.org/us/universitypress/subjects/classical-studies/classical-literature/feeling-and-classical-philology-knowing-antiquity-german-scholarship-17701920?format=PB) (Cambridge: Cambridge University Press, 2020), *[Journal of Hellenic Studies](https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/c-guthenke-feeling-and-classical-philology-knowing-antiquity-in-german-scholarship-17701920-classics-after-antiquity-cambridge-cambridge-university-press-2020-pp-xviii-223-75-9781316219331/B4CC389B15FCEC39F48F0AE6180BC8A7)*142, November 2022, pp. 461-2.

@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/45.png'
 ---
 
 The last two months have seen the appearance of two articles on very different topics. The first, entitled ['"Anti-Enlightenment": National Socialist educators’ troubled relationship with humanism and the philhellenist tradition'](/blog/anti-enlightenment-national-socialist-educators-troubled-relationship-with-humanism-and-the-philhellenist-tradition-2), was published in the latest issue of *Publications of the English Goethe Society*, a special issue dedicated to the topic of German philhellenism (for more information on the other articles in the volume, click [here](/blog/german-philhellenism-pegs-volume-82-issue-3)).

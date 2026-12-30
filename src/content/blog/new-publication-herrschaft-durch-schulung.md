@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/99.jpg'
 ---
 
 Helen's article ['*Herrschaft durch Schulung*: The *Nationalpolitische Erziehungsanstalten im Osten* and the Third Reich's Germanising mission'](/blog/herrschaft-durch-schulung-the-nationalpolitische-erziehungsanstalten-im-osten-and-the-third-reichs-germanising-mission) has recently been published in an edited volume entitled *Nationalsozialismus und Regionalbewusstsein im östlichen Europa. *Ideologie, Machtausbau, Beharrung**(National Socialism and Regional Consciousness in Eastern Europe: Ideology, Construction of Power, Persistence), edited by Burkhard Olschowsky and Ingo Loose.

@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2023-11-22'
+image: '/wp-content/uploads/2023/11/978-3-031-13794-5.webp'
 ---
 
 in *[The Palgrave Handbook of Testimony and Culture](https://doi.org/10.1007/978-3-031-13794-5_4)*, ed. Sara Jones, Roger Woods, Basingstoke (Palgrave Macmillan), 2023, pp. 65-90 (co-written with Achim Saupe).

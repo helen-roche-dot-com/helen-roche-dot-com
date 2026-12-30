@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2023-11-22'
+image: '/wp-content/uploads/2023/11/page_1.webp'
 ---
 
 Review of Roland Färber and Fabian Link (eds), *[Die Altertumswissenschaften an der Universität Frankfurt 1914-1950](https://schwabe.ch/die-altertumswissenschaften-an-der-universitaet-frankfurt-1914-1950-978-3-7965-4039-4)*, (Basel: Schwabe Verlag, 2019), *<Germania: Anzeiger der Römisch-Germanischen Kommission des Deutschen Archäologischen Instituts>*100, 2022, pp. 455-6.

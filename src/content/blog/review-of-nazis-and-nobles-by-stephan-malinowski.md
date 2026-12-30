@@ -5,6 +5,7 @@ tags:
 - Reviews
 - Work
 draft: false
+image: '/wp-content/uploads/2023/02/aadf93.jpg'
 ---
 
 Review of *[Nazis and Nobles: The History of a Misalliance](https://global.oup.com/academic/product/nazis-and-nobles-9780198842552?cc=us&lang=en&)*,by Stephan Malinowski (Oxford: Oxford University Press, 2021), in the *[American Historical Review](https://doi.org/10.1093/ahr/rhac414)* 127 (4), December 2022, pp. 1942–1943.

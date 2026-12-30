@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-10-31'
+image: '/wp-content/uploads/2021/10/97.jpg'
 ---
 
 Review of Damian Valdez, *[German Philhellenism: The Pathos of the Historical Imagination from Winckelmann to Goethe](https://www.palgrave.com/gp/book/9781137293145)* (Basingstoke: Palgrave Macmillan, 2014), in [*Journal for Eighteenth-Century Studies*](http://onlinelibrary.wiley.com/doi/10.1111/1754-0208.12400/full) 40 (1), March 2017, pp. 138-9.

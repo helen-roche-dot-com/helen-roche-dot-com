@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2023-11-22'
+image: '/wp-content/uploads/2023/02/image.png'
 ---
 
 *[The Historical Journal](https://doi.org/10.1017/S0018246X22000358)* 66 (2), 2023, pp. 413-34.

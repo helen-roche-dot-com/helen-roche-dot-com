@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2024-07-03'
+image: '/wp-content/uploads/2021/10/79.jpg'
 ---
 
 Review of Jason Crouthamel's *[An Intimate History of the Front: Masculinity, Sexuality, and German Soldiers in the First World War](https://www.palgrave.com/gp/book/9781137376916)* (Basingstoke: Palgrave Macmillan, 2014), in [*Reviews in History*](http://www.history.ac.uk/reviews/review/1812).

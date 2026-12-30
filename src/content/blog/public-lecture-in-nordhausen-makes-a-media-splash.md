@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/107.jpg'
 ---
 
 On 24 October 2016, Helen gave a public lecture at Nordhausen's Museum Tabakspeicher (pictured).

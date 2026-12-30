@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2023-11-22'
+image: '/wp-content/uploads/2021/10/94.jpg'
 ---
 
 *[The Historical Journal](https://doi.org/10.1017/S0018246X17000322)* 61 (2), 2018, pp. 541-60.

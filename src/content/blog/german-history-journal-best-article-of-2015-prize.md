@@ -6,6 +6,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/75.gif'
 ---
 
 Helen's article ['Surviving *Stunde Null*: Narrating the fate of Nazi elite-school pupils during the collapse of the Third Reich'](https://doi.org/10.1093/gerhis/ghv100), forthcoming in *German History* journal, has just been awarded the periodical's "Best Article of 2015 Prize".

@@ -5,6 +5,7 @@ tags:
 - Outreach
 - Work
 draft: false
+image: '/wp-content/uploads/2021/10/125.png'
 ---
 
 In 2017-18, Helen gave a number of public-facing talks, including a guest lecture on ['Fascism and the Classics'](/blog/fascism-and-the-classics) given to students at Cranleigh School, and a talk on [Schulpforta’s transformation into a Napola](/blog/napola-schulpforta), presented in Berlin at the annual reunion of the Pförtner Bund, the Schulpforta old boys’ association, followed by a ‘podium discussion’ with three former Napola-pupils.

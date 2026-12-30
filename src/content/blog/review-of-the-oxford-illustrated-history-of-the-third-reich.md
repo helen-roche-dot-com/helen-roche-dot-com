@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-10-31'
+image: '/wp-content/uploads/2021/10/134.jpg'
 ---
 
 Review of [*The Oxford Illustrated History of the Third Reich*](https://global.oup.com/academic/product/the-oxford-illustrated-history-of-the-third-reich-9780198728283?cc=us&lang=en&), ed. Robert Gelatelly (Oxford: Oxford University Press, 2017), published in [*History: The Journal of the Historical Association*](https://doi.org/10.1111/1468-229X.12873) 104, Issue 362, October 2019, 783-5.

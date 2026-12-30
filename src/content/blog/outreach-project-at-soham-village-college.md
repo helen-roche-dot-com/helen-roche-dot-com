@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2013/03/Screen-shot-2013-03-20-at-18.03.15.png'
 ---
 
 On 20 March 2013, Helen gave a talk to GCSE students at [Soham Village College](http://www.sohamvc.org/), a specialist Technology and Languages College which gained Academy status in 2011. The event was organised in collaboration with the [Cambridge University Museums outreach initiative](http://www.fitzmuseum.cam.ac.uk/dept/education/schoolscolleges/).

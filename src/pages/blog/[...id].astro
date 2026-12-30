@@ -119,17 +119,7 @@ const generatedSocialImage = `/og/blog/${post.id}.png`
       />
     )}
   {headings.length > 1 && <TOCHeader slot="toc-header" headings={headings} />}
-  {post.data.image && (
-      <Image
-        src={post.data.image}
-        alt={post.data.title}
-        width={1200}
-        height={630}
-        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px"
-        class="post-hero-image"
-        loading="lazy"
-      />
-    )}
+
 
   <header class="post-header">
     <h1 id="post-title">
@@ -159,6 +149,18 @@ const generatedSocialImage = `/og/blog/${post.id}.png`
         </ul>
       )}
   </header>
+  
+  {post.data.image && (
+      <Image
+        src={post.data.image}
+        alt={post.data.title}
+        width={1200}
+        height={630}
+        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px"
+        class="post-hero-image"
+        loading="lazy"
+      />
+    )}
 
   <PostNav
     prevPost={navigation.newer}

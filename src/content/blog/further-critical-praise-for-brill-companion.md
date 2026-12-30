@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-08'
+image: '/wp-content/uploads/2021/10/120.png'
 ---
 
 Helen’s most recent edited volume, the [*Brill Companion to the Classics, Fascist Italy and Nazi Germany*](https://brill.com/view/title/23539) (2018) has just received another extremely favourable review in *The Classical Journal.*

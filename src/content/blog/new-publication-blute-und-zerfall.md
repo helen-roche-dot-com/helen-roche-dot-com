@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/124.jpg'
 ---
 
 Helen’s article, [‘*Blüte und Zerfall*: “Schematic Narrative Templates” of decline and fall in *völkisch* and National Socialist racial ideology’](/blog/blute-und-zerfall-schematic-narrative-templates-of-decline-and-fall-in-volkisch-and-national-socialist-racial-ideology), has just been published by Berghahn books in a volume entitled *The Persistence of Race: Continuity and Change in Germany from the Wilhelmine Empire to National Socialism*, edited by Lara Day and Oliver Haag.

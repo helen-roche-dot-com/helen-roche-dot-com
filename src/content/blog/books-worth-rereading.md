@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-08'
+image: '/wp-content/uploads/2021/10/106.jpg'
 ---
 
 Review essay, published in the [*International Journal of Play*](http://dx.doi.org/10.1080/21594937.2016.1219122) 5 (3), 2016 (special issue on *Histories of Play*, edited by Kate Darian-Smith and Simon Sleight), pp. 343-345.

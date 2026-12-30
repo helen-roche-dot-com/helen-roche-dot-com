@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/131.png'
 ---
 
 Helen has just published an article entitled ['Antisemitismus und Eliteerziehung in den Nationalpolitischen Erziehungsanstalten'](/blog/antisemitismus-und-eliteerziehung-in-den-nationalpolitischen-erziehungsanstalten) in the newsletter of the *Stiftung niedersächsische Gedenkstätten* (2017).

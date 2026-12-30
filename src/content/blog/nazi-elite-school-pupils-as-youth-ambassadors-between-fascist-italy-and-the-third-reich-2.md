@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2024-05-09'
+image: '/wp-content/uploads/2024/05/ehqb_54_2.webp'
 ---
 
 *[European History Quarterly](https://doi.org/10.1177/02656914241236618)* 54 (2), 2024, 258-275 [(Special Issue: The Cultural Axis between Fascist Italy and Nazi Germany)](https://journals.sagepub.com/toc/ehqb/54/2).

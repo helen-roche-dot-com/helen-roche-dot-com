@@ -5,6 +5,7 @@ tags:
 - Important
 - News
 draft: false
+image: '/wp-content/uploads/2024/05/Ricerche-Storiche-3-2023.jpg'
 ---
 
 Helen has recently published two new articles in the leading historical journals *[Ricerche Storiche](https://www.pacinieditore.it/prodotto/ricerche-storiche-3-2023/)* and *[European History Quarterly](https://doi.org/10.1177/02656914241236618)*.

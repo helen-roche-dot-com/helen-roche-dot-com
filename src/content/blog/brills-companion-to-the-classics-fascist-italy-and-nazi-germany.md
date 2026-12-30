@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/120.png'
 ---
 
 [edited by Helen Roche and Kyriakos Demetriou (*Brill's Companions to Classical Reception*, Volume 12), Leiden 2018.](https://brill.com/view/title/23539)

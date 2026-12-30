@@ -5,6 +5,7 @@ tags:
 - Books
 - Work
 draft: false
+image: '/wp-content/uploads/2025/10/Screenshot-2025-10-02-at-09.10.15.png'
 ---
 
 [Potsdam: Brandenburgische Landeszentrale für politische Bildung, 2025](https://www.politische-bildung-brandenburg.de/ausstellungen/napola-potsdam)

@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/131.png'
 ---
 
 [*Stiftung niedersächsische Gedenkstätten – Jahresbericht: Schwerpunktthema – Kindheit im Nationalsozialismus*](https://www.stiftung-ng.de/fileadmin/dateien/Stiftung/ueber_uns/Jahresberichte/Jahresbericht_SnG_2017_web.pdf) (2017), pp. 12-17.

@@ -6,6 +6,7 @@ tags:
 - News
 draft: false
 updatedAt: '2025-05-26'
+image: '/wp-content/uploads/2025/04/22116249-kopie.jpg'
 ---
 
 Helen has just been appointed as co-Editor-in-Chief of *[Fascism: Journal of Comparative Fascist Studies](https://www.aup-online.com/content/journals/22116257)*. Having moved from Brill publishers, the journal is being relaunched by Central European University Press, an imprint of Amsterdam University Press, with the first CEUP issuer appearing this summer.

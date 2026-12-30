@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-04'
+image: '/wp-content/uploads/2021/10/27.jpg'
 ---
 
 Helen’s article ‘"*Spartanische Pimpfe*": The Importance of Sparta in the Educational Ideology of the Adolf Hitler Schools’, has been published in *Sparta in Modern Thought*, ed. Stephen Hodkinson, Ian Macgregor Morris (Swansea: Classical Press of Wales).

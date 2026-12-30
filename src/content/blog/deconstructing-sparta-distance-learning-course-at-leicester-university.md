@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/48.png'
 ---
 
 Helen has recently contributed to a distance-learning course which is currently offered by the University of Leicester, entitled 'Deconstructing Sparta'. The coursebook contains ten thematic chapters, which aim to synthesise the most up-to-date scholarship on Sparta in an engaging and readable fashion. The chapters also include guides to further reading, study questions, and notes towards further exploration of the topic in question.

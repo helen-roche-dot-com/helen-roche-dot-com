@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2024-10-10'
+image: '/wp-content/uploads/2021/10/9780198726128.jpg'
 ---
 
 [Oxford: Oxford University Press, 2021.](https://global.oup.com/academic/product/the-third-reichs-elite-schools-9780198904397?lang=en&cc=gb)

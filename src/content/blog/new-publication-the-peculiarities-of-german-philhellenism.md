@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/94.jpg'
 ---
 
 Helen's article ['The Peculiarities of German Philhellenism'](https://doi.org/10.1017/S0018246X17000322) has just been published in *The Historical Journal*.

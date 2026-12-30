@@ -31,7 +31,7 @@ const blog = defineCollection({
         createdAt: dateSchema,
         updatedAt: dateSchema.optional(),
         order: z.number().optional(),
-        image: image().optional(),
+        image: z.string().optional(),
         tags: z
           .array(z.string())
           .default([])

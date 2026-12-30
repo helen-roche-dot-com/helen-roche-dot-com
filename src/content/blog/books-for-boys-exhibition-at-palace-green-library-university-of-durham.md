@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/67.jpg'
 ---
 
 From 27th September 2014 to 18th January 2015, a selection of editions from Helen's comprehensive collection of Prussian cadet-school literature were displayed as part of an exhibition at Durham University's [Palace Green Library](https://www.dur.ac.uk/palace.green/), entitled 'Books for Boys: Heroism, Adventure and Empire at the Dawn of the First World War'. The exhibition was the first in a series of exhibitions linked to the national centenary commemoration of the First World War.

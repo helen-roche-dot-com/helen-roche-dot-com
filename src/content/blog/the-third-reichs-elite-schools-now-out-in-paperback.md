@@ -5,6 +5,7 @@ tags:
 - Important
 - News
 draft: false
+image: '/wp-content/uploads/2021/10/9780198726128.jpg'
 ---
 
 Helen's monograph *[The Third Reich's Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)* has now been released in an affordable paperback edition.

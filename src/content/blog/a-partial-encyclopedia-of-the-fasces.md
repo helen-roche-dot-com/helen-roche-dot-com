@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2025-05-25'
+image: '/wp-content/uploads/2024/10/91SSXGh7H9L._SL1500_-3876726756.jpg'
 ---
 
 Review of T. Corey Brennan's *[The Fasces: A History of Ancient Rome's Most Dangerous Political Symbol](https://global.oup.com/academic/product/the-fasces-9780197644881?q=fasces%20brennan&lang=en&cc=gb#)* (New York: Oxford University Press, 2022), *[Arion: A Journal of Humanities and the Classics](https://www.bu.edu/arion/archive/vol-32/)* 32 (1), Spring/Summer 2024, 177-91.

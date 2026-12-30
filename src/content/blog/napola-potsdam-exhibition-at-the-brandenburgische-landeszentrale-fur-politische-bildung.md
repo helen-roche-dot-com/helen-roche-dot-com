@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2025-07-28'
+image: '/wp-content/uploads/2025/05/BLP_NAPOLA_Website_Header_01.jpg'
 ---
 
 In 2024-5, Helen collaborated with [Brandenburg's State Centre for Civic Education](https://www.politische-bildung-brandenburg.de/ausstellungen/napola-potsdam) on an exhibition featuring the history of the Napola in Potsdam. The current site of the Centre, and the current State Government of Brandenburg, used to be the site of the Nazi elite-school in Potsdam. The Centre welcomed this opportunity to explore the contested history of the location.

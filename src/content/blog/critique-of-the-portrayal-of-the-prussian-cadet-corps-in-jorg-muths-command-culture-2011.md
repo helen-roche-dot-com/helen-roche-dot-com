@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-10-31'
+image: '/wp-content/uploads/2021/10/34.jpg'
 ---
 
 The recent discussion of Jörg Muth's *Command Culture: Officer Education in the U.S. Army and the German Armed Forces, 1901-1940, and the Consequences for World War II* (Denton: University of North Texas Press, 2011) on the 'H-WAR' Military History discussion list piqued my interest, and I therefore bought a copy, thinking that it could be useful for my own work.

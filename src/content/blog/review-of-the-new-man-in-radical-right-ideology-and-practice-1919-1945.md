@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/135.jpg'
 ---
 
 Review of [*The “New Man” in Radical Right Ideology and Practice, 1919-1945*](https://www.bloomsbury.com/us/the-new-man-in-radical-right-ideology-and-practice-1919-45-9781474281096/), ed. Jorge Dagnino, Matthew Feldman, and Paul Stocker (London: Bloomsbury, 2018), published in [*Reviews in History*](https://reviews.history.ac.uk/review/2386) (Institute of Historical Research e-journal), review no. 2386, April 2020.

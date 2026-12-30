@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-10-31'
+image: '/wp-content/uploads/2021/10/113.jpg'
 ---
 
 Review of [*Wilhelm Müller und der Philhellenismus*](http://www.frank-timme.de/verlag/verlagsprogramm/buch/verlagsprogramm/bd-50-marco-hillemanntobias-roth-hg-wilhelm-mueller-und-der-philhellenismus/backPID/literaturwissenschaft.html), edited by Marco Hillemann and Tobias Roth (Berlin: Frank & Timme, 2015), in *[German Quarterly](http://onlinelibrary.wiley.com/doi/10.1111/gequ.2017.90.issue-4/issuetoc)* 90 (4), Fall 2017, pp. 496-7.

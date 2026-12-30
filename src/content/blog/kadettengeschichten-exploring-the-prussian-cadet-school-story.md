@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2023-11-22'
+image: '/wp-content/uploads/2021/10/68.jpg'
 ---
 
 in [*Books for Boys: Literacy, Nation and the First World War*](https://www.dur.ac.uk/palace.green/whatson/details/?id=21268), ed. Simon James, Durham (Durham Institute for Advanced Study) 2014, pp. 20-5.

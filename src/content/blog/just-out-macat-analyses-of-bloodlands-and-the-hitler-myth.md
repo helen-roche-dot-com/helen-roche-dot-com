@@ -5,6 +5,7 @@ tags:
 - Important
 - News
 draft: false
+image: '/wp-content/uploads/2021/10/123.jpg'
 ---
 
 Helen's analyses of Ian Kershaw's [*The Hitler Myth*](https://www.routledge.com/The-Hitler-Myth/Roche/p/book/9781912128563) and Timothy Snyder's [*Bloodlands*](https://www.routledge.com/Bloodlands-Europe-Between-Hitler-and-Stalin/Roche/p/book/9781912128976) have recently been published by Routledge in the *Macat Library* series of guides to classic works of scholarship.

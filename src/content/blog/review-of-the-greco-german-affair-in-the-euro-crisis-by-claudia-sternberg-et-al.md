@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/132.jpg'
 ---
 
 Review of Claudia Sternberg (et al.), [*The Greco-German Affair in the Euro Crisis: Mutual Recognition Lost*](https://www.ucl.ac.uk/european-institute/news/2018/oct/greco-german-affair-euro-crisis-mutual-recognition-lost-book-review-helen-roche) (Basingstoke: Palgrave Macmillan, 2018), published on the UCL European Studies blog, 29 October 2018.

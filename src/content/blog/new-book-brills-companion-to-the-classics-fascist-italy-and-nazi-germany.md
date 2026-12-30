@@ -6,6 +6,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/121.jpg'
 ---
 
 [*Brill's Companion to the Classics, Fascist Italy and Nazi Germany*](/blog/brills-companion-to-the-classics-fascist-italy-and-nazi-germany), edited by Helen Roche and Kyriakos Demetriou, has just been published by Brill.

@@ -5,6 +5,7 @@ tags:
 - Outreach
 - Work
 draft: false
+image: /wp-content/uploads/2023/11/Screenshot-2023-11-23-at-15.18.29.png
 ---
 
 In addition to media surrounding her lecture in Nordhausen, Helen was interviewed by the Gerda Henkel Stiftung, the *Cambridge News*, and the *Leipziger Volkszeitung* (pictured) about her research on the Napolas.

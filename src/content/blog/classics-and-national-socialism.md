@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-10-31'
+image: '/wp-content/uploads/2021/10/133.png'
 ---
 
 Review of [*Klio und die Nationalsozialisten: Gesammelte Schriften zur Wissenschafts und Rezeptionsgeschichte*](https://www.harrassowitz-verlag.de/title_1375.ahtml) (Wiesbaden: Harassowitz, 2017), published in [*The Classical Review*](https://doi.org/10.1017/S0009840X19000118) 69 (2), October 2019, pp. 666-7.

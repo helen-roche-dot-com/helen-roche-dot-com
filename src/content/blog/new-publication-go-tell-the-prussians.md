@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/f9bdfacb6aeafcf7e90031980e4f734d.jpg'
 ---
 
 Helen's article, ['"Go, tell the Prussians...": The Spartan paradigm in Prussian military thought during the long nineteenth century'](/blog/go-tell-the-prussians-the-spartan-paradigm-in-prussian-military-thought-during-the-long-nineteenth-century), has just been published in *New Voices in Classical Reception Studies*e-journal.

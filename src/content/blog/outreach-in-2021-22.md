@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2023-11-23'
+image: '/wp-content/uploads/2021/10/9780198726128.jpg'
 ---
 
 This year saw numerous media reports and broadcasts surrounding the publication of Helen's second book, *[The Third Reich's Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)*, in November 2021 (you can find a partial list below).

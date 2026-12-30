@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-08'
+image: '/wp-content/uploads/2021/11/9781316608944.jpg'
 ---
 
 Review of *[Building a Nazi Europe: The SS's Germanic Volunteers](https://www.cambridge.org/gb/academic/subjects/history/twentieth-century-european-history/building-nazi-europe-sss-germanic-volunteers?format=PB)* by Martin Gutmann (Cambridge: Cambridge University Press, 2017), in *[History: *The Journal of the Historical Association*](https://onlinelibrary.wiley.com/doi/epdf/10.1111/1468-229X.13077)* 106, Issue 369, December 2020, pp.143-5.

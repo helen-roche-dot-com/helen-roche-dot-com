@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/45.png'
 ---
 
 Guest-edited Special Issue of [*Publications of the English Goethe Society*](https://englishgoethesociety.org/Publications), October 2013.

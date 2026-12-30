@@ -5,6 +5,7 @@ tags:
 - Outreach
 - Work
 draft: false
+image: '/wp-content/uploads/2021/11/Khameleonlogo_finallogo-11.png'
 ---
 
 Helen recently contributed a podcast on [‘Classics in Nazi Germany’](https://www.khameleonproductions.org/classics-in-nazi-germany) to a series of podcasts on Classics and decolonisation hosted by Khameleon Productions.

@@ -5,6 +5,7 @@ tags:
 - News
 draft: false
 updatedAt: '2021-11-07'
+image: '/wp-content/uploads/2021/10/100.png'
 ---
 
 On 16 March 2016, Helen presented a paper entitled ['A Love-Hate Relationship? The impact of historical philhellenism on Germany's view of the "Greek Crisis"'](/blog/a-love-hate-relationship-the-impact-of-historical-philhellenism-on-germanys-view-of-the-greek-crisis) at a workshop held at the Taylor Institution, University of Oxford.

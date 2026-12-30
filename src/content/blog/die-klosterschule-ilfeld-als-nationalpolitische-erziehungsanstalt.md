@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2023-11-22'
+image: '/wp-content/uploads/2021/10/129.png'
 ---
 
 in *[Die Klosterkammer Hannover 1931-1955: Eine Mittelbehörde zwischen wirtschaftlicher Rationalität und Politisierung](https://www.wallstein-verlag.de/9783835333000-die-klosterkammer-hannover-1931-1955.html)*, ed. Detlef Schmiechen Ackermann *et al.*, Göttingen (Wallstein), 2018, pp. 605-26.

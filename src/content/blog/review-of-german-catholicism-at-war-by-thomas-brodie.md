@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2023-11-22'
+image: '/wp-content/uploads/2023/11/9780198827023.jpg'
 ---
 
 Review of Thomas Brodie, *[German Catholicism at War 1939-1945](https://global.oup.com/academic/product/german-catholicism-at-war-1939-1945-9780198827023?q=thomas%20brodie&lang=en&cc=gb)* (Oxford: Oxford University Press, 2018), *[History. The Journal of the Historical Association](https://onlinelibrary.wiley.com/doi/epdf/10.1111/1468-229X.13254)*107, Issue 374, January 2022, pp. 184-6.

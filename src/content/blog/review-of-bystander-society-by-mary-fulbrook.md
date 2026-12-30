@@ -5,6 +5,7 @@ tags:
 - Reviews
 - Work
 draft: false
+image: '/wp-content/uploads/2025/05/61yObNiTJPL._SL1500_-3162670777.jpg'
 ---
 
 Review of Mary Fulbrook's [*Bystander Society: Conformity and Complicity in Nazi Germany and the Holocaust*](https://doi.org/10.1093/oso/9780197691717.001.0001) (Oxford, Oxford University Press, 2023), [*The English Historical Review*](https://doi.org/10.1093/ehr/ceaf010) 140, Issue 602, February 2025, pp. 266–268.

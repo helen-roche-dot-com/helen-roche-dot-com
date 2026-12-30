@@ -6,6 +6,7 @@ tags:
 - Work
 draft: false
 updatedAt: '2021-11-02'
+image: '/wp-content/uploads/2021/10/47.png'
 ---
 
 Review of Anne C. Nagel's *[Hitlers Bildungsreformer. Das Reichsministerium für Wissenschaft, Erziehung und Volksbildung 1934-1945](http://www.fischerverlage.de/buch/hitlers_bildungsreformer/9783596194254)* (Frankfurt am Main: Fischer Taschenbuch, 2012), in [*Reviews in History*](http://www.history.ac.uk/reviews/review/1576).
