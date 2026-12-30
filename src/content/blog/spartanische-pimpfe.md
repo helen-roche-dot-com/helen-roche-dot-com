@@ -11,7 +11,7 @@ Helen’s article ‘"*Spartanische Pimpfe*": The Importance of Sparta in the Ed
 
 
 
-[For more information and to read an abstract, click here.](http://wordpress-migration.local/work/2012/01/11/spartanische-pimpfe-the-importance-of-sparta-in-the-ideology-of-the-adolf-hitler-schools/)
+[For more information and to read an abstract, click here.](/blog/spartanische-pimpfe-the-importance-of-sparta-in-the-ideology-of-the-adolf-hitler-schools)
 
 
 

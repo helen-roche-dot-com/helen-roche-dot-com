@@ -21,4 +21,4 @@ This paper will explore some of the general background to these exchange program
 
 
 
-An article focusing on Napola exchange-programmes with British public schools has now been published in [*Angermion: Yearbook for Anglo-German Literary Criticism, Intellectual History and Cultural Transfers / Jahrbuch für britisch-deutsche Kulturbeziehungen*](http://wordpress-migration.local/work/2013/10/23/zwischen-freundschaft-und-feindschaft-exploring-relationships-between-pupils-at-the-napolas-and-british-public-schoolboys/) 6, 2013, pp. 101-126.
+An article focusing on Napola exchange-programmes with British public schools has now been published in [*Angermion: Yearbook for Anglo-German Literary Criticism, Intellectual History and Cultural Transfers / Jahrbuch für britisch-deutsche Kulturbeziehungen*](/blog/zwischen-freundschaft-und-feindschaft-exploring-relationships-between-pupils-at-the-napolas-and-british-public-schoolboys) 6, 2013, pp. 101-126.

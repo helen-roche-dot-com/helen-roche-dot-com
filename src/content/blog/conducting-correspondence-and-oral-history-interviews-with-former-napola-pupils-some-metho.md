@@ -56,7 +56,7 @@ PROGRAMME
 
 
 
-A volume entitled [*Früher/später: Zeugnisse in der Zeit*](http://wordpress-migration.local/work/2013/05/12/why-we-knew-nothing-about-auschwitz-former-nazi-elite-school-pupils-attempts-to-come-to-terms-with-the-holocaust/), including essays based on the papers given at this workshop, is to be published by De Gruyter.
+A volume entitled [*Früher/später: Zeugnisse in der Zeit*](/blog/why-we-knew-nothing-about-auschwitz-former-nazi-elite-school-pupils-attempts-to-come-to-terms-with-the-holocaust), including essays based on the papers given at this workshop, is to be published by De Gruyter.
 
 
 

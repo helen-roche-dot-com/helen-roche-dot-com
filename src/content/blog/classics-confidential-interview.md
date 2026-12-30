@@ -11,7 +11,7 @@ On 11th November 2011, Helen was interviewed by Dr. Jessica Hughes of Classics C
 
 
 
-[To view the video, entitled 'Sparta and the Nazi Imagination', click here.](http://wordpress-migration.local/work/2013/03/19/classics-confidential-interview-sparta-and-the-nazi-imagination/)
+[To view the video, entitled 'Sparta and the Nazi Imagination', click here.](/blog/classics-confidential-interview-sparta-and-the-nazi-imagination)
 
 
 

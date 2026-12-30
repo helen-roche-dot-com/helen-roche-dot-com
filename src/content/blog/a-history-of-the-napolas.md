@@ -13,4 +13,4 @@ Invited lecture, given via zoom to pupils at [Brentwood School](https://www.bren
 
 
 
-This talk gave a brief overview of Helen’s recently-published second monograph, *[The Third Reich’s Elite Schools: A History of the Napolas](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/)* (OUP, 2021).
+This talk gave a brief overview of Helen’s recently-published second monograph, *[The Third Reich’s Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)* (OUP, 2021).

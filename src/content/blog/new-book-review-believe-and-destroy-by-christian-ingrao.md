@@ -11,4 +11,4 @@ Helen's review of Christian Ingrao's monograph *[Believe and Destroy: Intellectu
 
 
 
-[To read the review in its entirety, click here.](http://wordpress-migration.local/work/2013/04/29/an-uncompromising-generation-in-a-french-impressionist-key-christian-ingraos-anatomisation-of-intellectuals-in-the-ss-war-machine/)
+[To read the review in its entirety, click here.](/blog/an-uncompromising-generation-in-a-french-impressionist-key-christian-ingraos-anatomisation-of-intellectuals-in-the-ss-war-machine)

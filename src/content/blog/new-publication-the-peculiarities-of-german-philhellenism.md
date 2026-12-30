@@ -15,4 +15,4 @@ Studies of German philhellenism have often focused upon the idealization of Gree
 
 
 
-[For more information, click here.](http://wordpress-migration.local/work/2018/01/27/the-peculiarities-of-german-philhellenism/)
+[For more information, click here.](/blog/the-peculiarities-of-german-philhellenism)

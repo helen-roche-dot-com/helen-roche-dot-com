@@ -15,4 +15,4 @@ Helen's chapter, entitled 'Later Reception and Modern Recreation of Sparta', cha
 
 
 
-[For more information on the project, click here.](http://wordpress-migration.local/work/2013/10/25/deconstructing-sparta-distance-learning-course-at-leicester-university/)
+[For more information on the project, click here.](/blog/deconstructing-sparta-distance-learning-course-at-leicester-university)

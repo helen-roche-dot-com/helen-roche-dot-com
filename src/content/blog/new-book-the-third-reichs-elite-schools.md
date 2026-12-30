@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2022-02-09'
 ---
 
-Helen's second monograph, *[The Third Reich's Elite Schools: A History of the Napolas](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/)*, has now been published by Oxford University Press.
+Helen's second monograph, *[The Third Reich's Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)*, has now been published by Oxford University Press.
 
 
 
@@ -15,7 +15,7 @@ Helen's research draws on material from eighty archives in six different countri
 
 
 
-[For more information, click here.](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/)
+[For more information, click here.](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)
 
 
 

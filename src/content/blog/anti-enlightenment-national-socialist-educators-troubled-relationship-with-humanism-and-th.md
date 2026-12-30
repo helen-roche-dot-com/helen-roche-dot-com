@@ -25,4 +25,4 @@ The paper will also consider the ways in which National Socialist educators ofte
 
 
 
-An article based on this talk has now been published in *[Publications of the English Goethe Society](http://wordpress-migration.local/work/2012/11/05/anti-enlightenment-national-socialist-educators-troubled-relationship-with-humanism-and-the-philhellenist-tradition-2/)* 82(3), 2013, pp. 193-207.
+An article based on this talk has now been published in *[Publications of the English Goethe Society](/blog/anti-enlightenment-national-socialist-educators-troubled-relationship-with-humanism-and-the-philhellenist-tradition-2)* 82(3), 2013, pp. 193-207.

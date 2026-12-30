@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-On 25 February 2014, Helen gave a paper entitled ['Education for Death? The glorification of self-sacrificial heroism in Prussian cadet-school literature'](http://wordpress-migration.local/work/2014/02/25/education-for-death-the-glorification-of-self-sacrificial-heroism-in-prussian-cadet-school-literature/) at the Life-Cycles Seminar, Institute of Historical Research, University of London.
+On 25 February 2014, Helen gave a paper entitled ['Education for Death? The glorification of self-sacrificial heroism in Prussian cadet-school literature'](/blog/education-for-death-the-glorification-of-self-sacrificial-heroism-in-prussian-cadet-school-literature) at the Life-Cycles Seminar, Institute of Historical Research, University of London.
 
 
 

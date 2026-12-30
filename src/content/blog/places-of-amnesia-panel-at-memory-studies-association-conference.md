@@ -11,4 +11,4 @@ On 5 December 2016, Helen convened and spoke at a panel on 'Places of Amnesia', 
 
 
 
-[For more information and a programme, click here.](http://wordpress-migration.local/work/2016/12/01/places-of-amnesia-and-postwar-german-memory-culture/)
+[For more information and a programme, click here.](/blog/places-of-amnesia-and-postwar-german-memory-culture)

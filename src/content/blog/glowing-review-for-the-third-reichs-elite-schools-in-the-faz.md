@@ -8,7 +8,7 @@ draft: false
 updatedAt: '2022-06-08'
 ---
 
-On 13 May 2022, Helen's book *[The Third Reich's Elite Schools: A History of the Napolas](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/)* received an extremely favourable review in the *[Frankfurter Allgemeine Zeitung](https://www.faz.net/aktuell/feuilleton/buecher/totale-erziehung-helene-roches-geschichte-der-ns-eliteschulen-18025886.html)*, one of Germany's leading broadsheets.
+On 13 May 2022, Helen's book *[The Third Reich's Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)* received an extremely favourable review in the *[Frankfurter Allgemeine Zeitung](https://www.faz.net/aktuell/feuilleton/buecher/totale-erziehung-helene-roches-geschichte-der-ns-eliteschulen-18025886.html)*, one of Germany's leading broadsheets.
 
 
 

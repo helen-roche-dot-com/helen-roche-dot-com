@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-On 6 May 2016, Helen presented a paper entitled ['Contested Youth? The instrumentalisation of testimony in life-writing by former Nazi elite-school pupils'](http://wordpress-migration.local/work/2016/05/14/contested-youth-the-instrumentalisation-of-testimony-in-life-writing-by-former-nazi-elite-school-pupils/) at an international conference entitled 'Life of Testimony / Testimony of Lives: A Life-Writing Conference', at Queen Mary, University of London.
+On 6 May 2016, Helen presented a paper entitled ['Contested Youth? The instrumentalisation of testimony in life-writing by former Nazi elite-school pupils'](/blog/contested-youth-the-instrumentalisation-of-testimony-in-life-writing-by-former-nazi-elite-school-pupils) at an international conference entitled 'Life of Testimony / Testimony of Lives: A Life-Writing Conference', at Queen Mary, University of London.
 
 
 

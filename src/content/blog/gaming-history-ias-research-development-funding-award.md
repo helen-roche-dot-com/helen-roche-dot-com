@@ -12,4 +12,4 @@ Helen and Dr. Ladan Cockshut have just been awarded Research Development funding
 
 
 
-You can find more information on the project, which will take place in Easter 2025, [here](http://wordpress-migration.local/work/2024/11/27/ias-research-development-project-gaming-history/).
+You can find more information on the project, which will take place in Easter 2025, [here](/blog/ias-research-development-project-gaming-history).

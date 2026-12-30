@@ -20,4 +20,4 @@ Drawing on a number of first-hand accounts written at the time by Napola-pupils 
 
 
 
-[An article based on this paper has now been published in *European History Quarterly.*](http://wordpress-migration.local/work/2024/04/09/nazi-elite-school-pupils-as-youth-ambassadors-between-fascist-italy-and-the-third-reich-2/)
+[An article based on this paper has now been published in *European History Quarterly.*](/blog/nazi-elite-school-pupils-as-youth-ambassadors-between-fascist-italy-and-the-third-reich-2)

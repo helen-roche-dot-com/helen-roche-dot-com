@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-On 23 April 2014, a panel organised by Helen Roche and Lara Day, entitled ['Another Greece: Unexplored Aspects of 19th and 20th-century German Philhellenism'](http://wordpress-migration.local/work/2014/04/18/another-greece-unexplored-aspects-of-19th-and-20th-century-german-philhellenism/), took place at the European Social Science History Conference (ESSHC) 2014, International Institute for Social History, Vienna, as part of the 'Culture Network'.
+On 23 April 2014, a panel organised by Helen Roche and Lara Day, entitled ['Another Greece: Unexplored Aspects of 19th and 20th-century German Philhellenism'](/blog/another-greece-unexplored-aspects-of-19th-and-20th-century-german-philhellenism), took place at the European Social Science History Conference (ESSHC) 2014, International Institute for Social History, Vienna, as part of the 'Culture Network'.
 
 
 
@@ -35,4 +35,4 @@ The session was chaired by Jan Vermeiren (UEA), and the discussant was Richard W
 
 
 
-[For a description of the panel and mini-abstracts for each paper, click here.](http://wordpress-migration.local/work/2014/04/18/another-greece-unexplored-aspects-of-19th-and-20th-century-german-philhellenism/)
+[For a description of the panel and mini-abstracts for each paper, click here.](/blog/another-greece-unexplored-aspects-of-19th-and-20th-century-german-philhellenism)

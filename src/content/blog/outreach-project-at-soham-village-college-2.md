@@ -16,4 +16,4 @@ Pupils at Soham Village College recently founded a Classics Society called 'Plat
 
 
 
-[For more information, click here.](http://wordpress-migration.local/work/2013/03/20/outreach-project-at-soham-village-college/)
+[For more information, click here.](/blog/outreach-project-at-soham-village-college)

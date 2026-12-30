@@ -30,7 +30,7 @@ Works included in the exhibition included Paul von Szczepanski's *Spartanerjüng
 
 
 
-Helen also contributed a short essay, entitled ['*Kadettengeschichten*: Exploring the Prussian cadet-school story'](http://wordpress-migration.local/work/2014/09/16/kadettengeschichten-exploring-the-prussian-cadet-school-story/), to the general-interest volume accompanying the exhibition, entitled *Books for Boys: Literacy, Nation and the First World War* (ed. Simon James). Other chapters include 'Q is for Queen: The Reading Nation' (Simon James); 'The Adventures of Maja the Bee: A Strange Classic' (Jonathan Long), and 'Militarism in Britain? The Boy Scouts and the War Office before the Great War' (Matthew Johnson).
+Helen also contributed a short essay, entitled ['*Kadettengeschichten*: Exploring the Prussian cadet-school story'](/blog/kadettengeschichten-exploring-the-prussian-cadet-school-story), to the general-interest volume accompanying the exhibition, entitled *Books for Boys: Literacy, Nation and the First World War* (ed. Simon James). Other chapters include 'Q is for Queen: The Reading Nation' (Simon James); 'The Adventures of Maja the Bee: A Strange Classic' (Jonathan Long), and 'Militarism in Britain? The Boy Scouts and the War Office before the Great War' (Matthew Johnson).
 
 
 

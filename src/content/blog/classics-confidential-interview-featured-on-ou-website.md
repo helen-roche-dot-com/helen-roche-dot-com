@@ -15,4 +15,4 @@ The interview has now been featured in an article on the Open University's websi
 
 
 
-[To view the video, entitled 'Sparta and the Nazi Imagination', click here.](http://wordpress-migration.local/work/2013/03/19/classics-confidential-interview-sparta-and-the-nazi-imagination/)
+[To view the video, entitled 'Sparta and the Nazi Imagination', click here.](/blog/classics-confidential-interview-sparta-and-the-nazi-imagination)

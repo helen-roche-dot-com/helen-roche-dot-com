@@ -12,4 +12,4 @@ Presented at the [History Department Research Seminar](https://www.durham.ac.uk/
 
 
 
-This talk gave a brief overview of Helen's recently-published second monograph, *[The Third Reich's Elite Schools: A History of the Napolas](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/)* (OUP, 2021), as part of the History Department's 'Research Celebration' of recently published work by colleagues.
+This talk gave a brief overview of Helen's recently-published second monograph, *[The Third Reich's Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)* (OUP, 2021), as part of the History Department's 'Research Celebration' of recently published work by colleagues.

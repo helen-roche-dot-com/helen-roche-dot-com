@@ -12,4 +12,4 @@ On 29 May 2013, Helen presented a paper to the [Classics Department at Reading U
 
 
 
-The paper focused on material from Helen's recently-published article ["In Sparta fühlte ich mich wie in einer deutschen Stadt" (Goebbels): The Leaders of the Third Reich and the Spartan Nationalist paradigm'](http://wordpress-migration.local/work/2012/10/01/in-sparta-fuhlte-ich-mich-wie-in-einer-deutschen-stadt-goebbels-the-leaders-of-the-third-reich-and-the-spartan-nationalist-paradigm/), providing a synoptic overview of Nazi laconophilia, as well as its wider ramifications.
+The paper focused on material from Helen's recently-published article ["In Sparta fühlte ich mich wie in einer deutschen Stadt" (Goebbels): The Leaders of the Third Reich and the Spartan Nationalist paradigm'](/blog/in-sparta-fuhlte-ich-mich-wie-in-einer-deutschen-stadt-goebbels-the-leaders-of-the-third-reich-and-the-spartan-nationalist-paradigm), providing a synoptic overview of Nazi laconophilia, as well as its wider ramifications.

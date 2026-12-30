@@ -19,8 +19,8 @@ You can find links to the reviews here:
 
 
 
-[Review of 'Feeling and Classical Philology' by Constanze Güthenke](http://wordpress-migration.local/work/2022/11/22/review-of-feeling-and-classical-philology-by-constanze-guthenke/)
+[Review of 'Feeling and Classical Philology' by Constanze Güthenke](/blog/review-of-feeling-and-classical-philology-by-constanze-guthenke)
 
 
 
-[Review of 'Die Altertumswissenschaften an der Universität Frankfurt 1914-1950'](http://wordpress-migration.local/work/2022/11/22/review-of-die-altertumswissenschaften-an-der-universitat-frankfurt-1914-1950/)
+[Review of 'Die Altertumswissenschaften an der Universität Frankfurt 1914-1950'](/blog/review-of-die-altertumswissenschaften-an-der-universitat-frankfurt-1914-1950)

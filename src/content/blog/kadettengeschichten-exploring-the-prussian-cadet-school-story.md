@@ -24,4 +24,4 @@ This short essay investigates this little-known genre of German children's liter
 
 
 
-The article forms part of a general-interest volume published to accompany an exhibition organised by Durham University's Palace Green Library, entitled  ['Books for Boys: Heroism, Adventure and Empire at the Dawn of the First World War'](http://wordpress-migration.local/work/2014/11/23/books-for-boys-exhibition-at-palace-green-library-university-of-durham/), the first in a series of exhibitions linked to the national centenary commemoration of the First World War.
+The article forms part of a general-interest volume published to accompany an exhibition organised by Durham University's Palace Green Library, entitled  ['Books for Boys: Heroism, Adventure and Empire at the Dawn of the First World War'](/blog/books-for-boys-exhibition-at-palace-green-library-university-of-durham), the first in a series of exhibitions linked to the national centenary commemoration of the First World War.

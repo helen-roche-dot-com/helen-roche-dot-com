@@ -25,4 +25,4 @@ This panel sets out to explore some less familiar corners of the National Social
 
 
 
-An article based on this research, entitled ['The Biopolitics of Education in the Third Reich's "Special Schools" and "Elite Schools"'](http://wordpress-migration.local/work/2023/02/23/the-biopolitics-of-education-in-the-third-reichs-special-schools-and-elite-schools/) has now been published in *The Historical Journal* 66 (2), 2023, pp. 413-34.
+An article based on this research, entitled ['The Biopolitics of Education in the Third Reich's "Special Schools" and "Elite Schools"'](/blog/the-biopolitics-of-education-in-the-third-reichs-special-schools-and-elite-schools) has now been published in *The Historical Journal* 66 (2), 2023, pp. 413-34.

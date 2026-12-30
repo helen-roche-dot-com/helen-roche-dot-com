@@ -21,7 +21,7 @@ Using a variety of examples drawn from these racial interpretations of history, 
 
 
 
-An article based on this paper, entitled ['*Blüte und Zerfall*: "Schematic Narrative Templates" of decline and fall in *völkisch* and National Socialist racial ideology'](http://wordpress-migration.local/work/2017/10/29/blute-und-zerfall-schematic-narrative-templates-of-decline-and-fall-in-volkisch-and-national-socialist-racial-ideology/) has now been published in*The Persistence of Race: Continuity and Change in Germany from the Wilhelmine Empire to National Socialism*, ed. Lara Day, Oliver Haag (Oxford 2017).
+An article based on this paper, entitled ['*Blüte und Zerfall*: "Schematic Narrative Templates" of decline and fall in *völkisch* and National Socialist racial ideology'](/blog/blute-und-zerfall-schematic-narrative-templates-of-decline-and-fall-in-volkisch-and-national-socialist-racial-ideology) has now been published in*The Persistence of Race: Continuity and Change in Germany from the Wilhelmine Empire to National Socialism*, ed. Lara Day, Oliver Haag (Oxford 2017).
 
 
 

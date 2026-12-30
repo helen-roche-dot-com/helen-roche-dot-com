@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-Helen's article ['Schulische Erziehung und Entbürgerlichung'](http://wordpress-migration.local/work/2018/01/25/schulische-erziehung-und-entburgerlichung/) has just been published in a volume edited by Norbert Frei, entitled [*Wie bürgerlich war der Nationalsozialismus?*](https://www.wallstein-verlag.de/9783835330887-wie-buergerlich-war-der-nationalsozialismus.html).
+Helen's article ['Schulische Erziehung und Entbürgerlichung'](/blog/schulische-erziehung-und-entburgerlichung) has just been published in a volume edited by Norbert Frei, entitled [*Wie bürgerlich war der Nationalsozialismus?*](https://www.wallstein-verlag.de/9783835330887-wie-buergerlich-war-der-nationalsozialismus.html).
 
 
 

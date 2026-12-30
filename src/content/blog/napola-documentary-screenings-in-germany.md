@@ -13,7 +13,7 @@ Since 2022, Helen has been working on a [documentary project](http://wordpress-m
 
 
 
-The short documentary, which has been created in both English- and German-language versions, premiered in Potsdam in May, at the launch of Helen's exhibition on the Napola in Potsdam at the [Brandenburgische Landeszentrale für Politische Bildung](http://wordpress-migration.local/work/2025/05/25/napola-potsdam-exhibition-at-the-brandenburgische-landeszentrale-fur-politische-bildung/).
+The short documentary, which has been created in both English- and German-language versions, premiered in Potsdam in May, at the launch of Helen's exhibition on the Napola in Potsdam at the [Brandenburgische Landeszentrale für Politische Bildung](/blog/napola-potsdam-exhibition-at-the-brandenburgische-landeszentrale-fur-politische-bildung).
 
 
 
@@ -32,7 +32,7 @@ The short documentary, which has been created in both English- and German-langua
 
 
 
-Subsequent screenings have now taken place in [Nordhausen Town Hall](https://www.nordhausen.de/news/news_lang.php?ArtNr=31608), Reichenau Centre for Psychiatry, [Illenau](http://www.historischer-verein-rheinau.de/veranstaltungen/2731851/2025/07/18/die-napolas-im-dritten-reich-geschichte-erinnerung.html) [Culture-Forum](https://www.illenau-arkaden.de/aktuelles/doku-ueber-napolas-im-dritten-reich-wird-im-festsaal-gezeigt), Neubeuern boarding-school (as part of the school's 100th anniversary commemorations), and [Ludwig-Maximilians-Universität München](http://wordpress-migration.local/work/2025/07/22/die-napolas-im-dritten-reich-geschichte-und-erinnerung/).
+Subsequent screenings have now taken place in [Nordhausen Town Hall](https://www.nordhausen.de/news/news_lang.php?ArtNr=31608), Reichenau Centre for Psychiatry, [Illenau](http://www.historischer-verein-rheinau.de/veranstaltungen/2731851/2025/07/18/die-napolas-im-dritten-reich-geschichte-erinnerung.html) [Culture-Forum](https://www.illenau-arkaden.de/aktuelles/doku-ueber-napolas-im-dritten-reich-wird-im-festsaal-gezeigt), Neubeuern boarding-school (as part of the school's 100th anniversary commemorations), and [Ludwig-Maximilians-Universität München](/blog/die-napolas-im-dritten-reich-geschichte-und-erinnerung).
 
 
 

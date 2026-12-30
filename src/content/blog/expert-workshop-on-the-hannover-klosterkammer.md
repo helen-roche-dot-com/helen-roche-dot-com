@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-On 15 June 2017, Helen presented a paper entitled ['*"Welchen Gang die alte Klosterschule gehen wird, scheint leider noch nicht festzustehen...": NS-Machtdurchsetzungsprozesse in der Nationalpolitischen Erziehungsanstalt Ilfeld*'](http://wordpress-migration.local/work/2017/06/11/welchen-gang-die-alte-klosterschule-gehen-wird-scheint-leider-noch-nicht-festzustehen-ns-machtdurchsetzungsprozesse-in-der-nationalpolitischen-erziehungsanstalt-ilfeld/) at a two-day conference organised by the Leibniz Universität Hannover's [Institut für Didaktik der Demokratie](https://www.idd.uni-hannover.de/de/), entitled 'Die Klosterkammer Hannover im Nationalsozialismus'.
+On 15 June 2017, Helen presented a paper entitled ['*"Welchen Gang die alte Klosterschule gehen wird, scheint leider noch nicht festzustehen...": NS-Machtdurchsetzungsprozesse in der Nationalpolitischen Erziehungsanstalt Ilfeld*'](/blog/welchen-gang-die-alte-klosterschule-gehen-wird-scheint-leider-noch-nicht-festzustehen-ns-machtdurchsetzungsprozesse-in-der-nationalpolitischen-erziehungsanstalt-ilfeld) at a two-day conference organised by the Leibniz Universität Hannover's [Institut für Didaktik der Demokratie](https://www.idd.uni-hannover.de/de/), entitled 'Die Klosterkammer Hannover im Nationalsozialismus'.
 
 
 

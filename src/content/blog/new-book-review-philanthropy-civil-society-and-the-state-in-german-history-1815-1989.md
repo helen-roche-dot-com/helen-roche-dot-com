@@ -11,4 +11,4 @@ Helen's review of *[Philanthropy, Civil Society, and the State in German History
 
 
 
-[To read the review in its entirety, click here.](http://wordpress-migration.local/work/2013/03/16/review-of-philanthropy-civil-society-and-the-state-in-german-history-1815-1989-by-thomas-adam/)
+[To read the review in its entirety, click here.](/blog/review-of-philanthropy-civil-society-and-the-state-in-german-history-1815-1989-by-thomas-adam)

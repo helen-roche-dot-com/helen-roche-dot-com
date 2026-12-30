@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-Helen's essay ['*Kadettengeschichten*: Exploring the Prussian cadet-school story'](http://wordpress-migration.local/work/2014/09/16/kadettengeschichten-exploring-the-prussian-cadet-school-story/) has just been published in the catalogue for a new exhibition organised by Durham University's Palace Green Library, entitled *Books for Boys: Literacy, Nation and the First World War*.
+Helen's essay ['*Kadettengeschichten*: Exploring the Prussian cadet-school story'](/blog/kadettengeschichten-exploring-the-prussian-cadet-school-story) has just been published in the catalogue for a new exhibition organised by Durham University's Palace Green Library, entitled *Books for Boys: Literacy, Nation and the First World War*.
 
 
 
@@ -19,4 +19,4 @@ The exhibition, which runs from 27th September 2014 to 11th January 2015, explor
 
 
 
-In order to illuminate the workings of these bellicose stories on both sides of the Channel, ['Books for Boys'](http://wordpress-migration.local/work/2014/11/23/books-for-boys-exhibition-at-palace-green-library-university-of-durham/) will compare literature from England and Germany in comparative perspective. From this point of view, the lionisation of life in the Royal Prussian Cadet Corps peddled by authors such as Johannes van Dewall, Paul von Szczepanski and Ernst von Wildenbruch can provide an instructive parallel to English school- and adventure stories of the same period.
+In order to illuminate the workings of these bellicose stories on both sides of the Channel, ['Books for Boys'](/blog/books-for-boys-exhibition-at-palace-green-library-university-of-durham) will compare literature from England and Germany in comparative perspective. From this point of view, the lionisation of life in the Royal Prussian Cadet Corps peddled by authors such as Johannes van Dewall, Paul von Szczepanski and Ernst von Wildenbruch can provide an instructive parallel to English school- and adventure stories of the same period.

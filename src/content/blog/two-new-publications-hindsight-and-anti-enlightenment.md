@@ -7,11 +7,11 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-The last two months have seen the appearance of two articles on very different topics. The first, entitled ['"Anti-Enlightenment": National Socialist educators’ troubled relationship with humanism and the philhellenist tradition'](http://wordpress-migration.local/work/2012/11/05/anti-enlightenment-national-socialist-educators-troubled-relationship-with-humanism-and-the-philhellenist-tradition-2/), was published in the latest issue of *Publications of the English Goethe Society*, a special issue dedicated to the topic of German philhellenism (for more information on the other articles in the volume, click [here](http://wordpress-migration.local/work/2012/12/01/german-philhellenism-pegs-volume-82-issue-3/)).
+The last two months have seen the appearance of two articles on very different topics. The first, entitled ['"Anti-Enlightenment": National Socialist educators’ troubled relationship with humanism and the philhellenist tradition'](/blog/anti-enlightenment-national-socialist-educators-troubled-relationship-with-humanism-and-the-philhellenist-tradition-2), was published in the latest issue of *Publications of the English Goethe Society*, a special issue dedicated to the topic of German philhellenism (for more information on the other articles in the volume, click [here](/blog/german-philhellenism-pegs-volume-82-issue-3)).
 
 
 
-Meanwhile, the second article, entitled ['Spartan Supremacy: A "Possession for Ever"? Early fourth-century expectations of enduring ascendancy'](http://wordpress-migration.local/work/2012/06/03/spartan-supremacy-a-possession-for-ever-early-fourth-century-expectations-of-enduring-ascendancy/), appeared earlier this month in an edited volume on *Hindsight in Greek and Roman History*, edited by Anton Powell. The essays in this volume originated in a panel on ‘Hindsight: the importance of unfulfilled expectations in Greek and Roman history’, which formed part of the Sixth Celtic Conference in Classics, held at the University of Edinburgh in July 2010.
+Meanwhile, the second article, entitled ['Spartan Supremacy: A "Possession for Ever"? Early fourth-century expectations of enduring ascendancy'](/blog/spartan-supremacy-a-possession-for-ever-early-fourth-century-expectations-of-enduring-ascendancy), appeared earlier this month in an edited volume on *Hindsight in Greek and Roman History*, edited by Anton Powell. The essays in this volume originated in a panel on ‘Hindsight: the importance of unfulfilled expectations in Greek and Roman history’, which formed part of the Sixth Celtic Conference in Classics, held at the University of Edinburgh in July 2010.
 
 
 

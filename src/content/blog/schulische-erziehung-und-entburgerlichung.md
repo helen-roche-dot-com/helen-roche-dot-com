@@ -20,8 +20,8 @@ Given sufficient time, it seems highly likely that the Napolas would have become
 
 
 
-A [full version of this article](http://wordpress-migration.local/work/2022/12/01/nazi-elite-boarding-schools-and-the-attempted-creation-of-a-new-class-system/) has now been published in English in *[Global Perspectives on Boarding Schools in the Nineteenth and Twentieth Centuries](https://doi.org/10.1007/978-3-030-99041-1_4)*, ed. Daniel Gerster, Felicity Jenz, Basingstoke (Palgrave Macmillan), 2022, pp. 79-100.
+A [full version of this article](/blog/nazi-elite-boarding-schools-and-the-attempted-creation-of-a-new-class-system) has now been published in English in *[Global Perspectives on Boarding Schools in the Nineteenth and Twentieth Centuries](https://doi.org/10.1007/978-3-030-99041-1_4)*, ed. Daniel Gerster, Felicity Jenz, Basingstoke (Palgrave Macmillan), 2022, pp. 79-100.
 
 
 
-[[This article forms part of a long-standing research project on the history of the *Nationalpolitische Erziehungsanstalten.*](http://wordpress-migration.local/work/2015/08/12/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas/)](http://wordpress-migration.local/work/2015/08/12/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas/)
+[[This article forms part of a long-standing research project on the history of the *Nationalpolitische Erziehungsanstalten.*](/blog/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas)](/blog/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas)

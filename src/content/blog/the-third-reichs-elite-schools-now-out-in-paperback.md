@@ -7,7 +7,7 @@ tags:
 draft: false
 ---
 
-Helen's monograph *[The Third Reich's Elite Schools: A History of the Napolas](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/)* has now been released in an affordable paperback edition.
+Helen's monograph *[The Third Reich's Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)* has now been released in an affordable paperback edition.
 
 
 

@@ -24,4 +24,4 @@ However, not only did many of the Reich’s leading figures (such as Goering, Go
 
 
 
-An article based on this paper has been published in [*English and German Nationalist and Antisemitic Discourse, 1871-1945*](http://wordpress-migration.local/work/2012/10/01/in-sparta-fuhlte-ich-mich-wie-in-einer-deutschen-stadt-goebbels-the-leaders-of-the-third-reich-and-the-spartan-nationalist-paradigm/), ed. Felicity Rash, Geraldine Horan, Daniel Wildmann, Oxford 2013, pp. 91-115.
+An article based on this paper has been published in [*English and German Nationalist and Antisemitic Discourse, 1871-1945*](/blog/in-sparta-fuhlte-ich-mich-wie-in-einer-deutschen-stadt-goebbels-the-leaders-of-the-third-reich-and-the-spartan-nationalist-paradigm), ed. Felicity Rash, Geraldine Horan, Daniel Wildmann, Oxford 2013, pp. 91-115.

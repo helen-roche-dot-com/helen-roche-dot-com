@@ -12,4 +12,4 @@ Invited paper, presented at an expert workshop entitled 'Die Klosterkammer Hanno
 
 
 
-An article based on this talk has now been published in *[Die Klosterkammer Hannover 1931-1955: Eine Mittelbehörde zwischen wirtschaftlicher Rationalität und Politisierung](http://wordpress-migration.local/work/2019/10/27/die-klosterschule-ilfeld-als-nationalpolitische-erziehungsanstalt/)*, ed. Detlef Schmiechen Ackermann *et al*., Göttingen (Wallstein), 2018, 605-626.
+An article based on this talk has now been published in *[Die Klosterkammer Hannover 1931-1955: Eine Mittelbehörde zwischen wirtschaftlicher Rationalität und Politisierung](/blog/die-klosterschule-ilfeld-als-nationalpolitische-erziehungsanstalt)*, ed. Detlef Schmiechen Ackermann *et al*., Göttingen (Wallstein), 2018, 605-626.

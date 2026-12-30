@@ -17,8 +17,8 @@ During the mid-1930s, The Leys School in Cambridge embarked upon a series of Ang
 
 
 
-[To read a full account of the lecture, click here.](http://wordpress-migration.local/work/2015/07/31/lunchtime-lecture-at-the-cambridge-rotary-club/)
+[To read a full account of the lecture, click here.](/blog/lunchtime-lecture-at-the-cambridge-rotary-club)
 
 
 
-An article focusing on these exchange programmes has recently been published in [*Angermion: Yearbook for Anglo-German Literary Criticism, Intellectual History and Cultural Transfers / Jahrbuch für britisch-deutsche Kulturbeziehungen*](http://wordpress-migration.local/work/2013/10/23/zwischen-freundschaft-und-feindschaft-exploring-relationships-between-pupils-at-the-napolas-and-british-public-schoolboys/) 6, 2013, pp. 101-126.
+An article focusing on these exchange programmes has recently been published in [*Angermion: Yearbook for Anglo-German Literary Criticism, Intellectual History and Cultural Transfers / Jahrbuch für britisch-deutsche Kulturbeziehungen*](/blog/zwischen-freundschaft-und-feindschaft-exploring-relationships-between-pupils-at-the-napolas-and-british-public-schoolboys) 6, 2013, pp. 101-126.

@@ -8,7 +8,7 @@ draft: false
 updatedAt: '2021-11-02'
 ---
 
-On 7 July 2015, Helen gave a lunchtime lecture to the Rotary Club of Cambridge, entitled ['Nazis at the Leys: British public school exchange programmes with the Third Reich'](http://wordpress-migration.local/work/2015/07/07/nazis-at-the-leys-public-school-exchange-programmes-with-the-third-reich/). The talk was one in a series of general-interest lectures hosted by the Club throughout the year, and was well attended by local Rotarians.
+On 7 July 2015, Helen gave a lunchtime lecture to the Rotary Club of Cambridge, entitled ['Nazis at the Leys: British public school exchange programmes with the Third Reich'](/blog/nazis-at-the-leys-public-school-exchange-programmes-with-the-third-reich). The talk was one in a series of general-interest lectures hosted by the Club throughout the year, and was well attended by local Rotarians.
 
 
 

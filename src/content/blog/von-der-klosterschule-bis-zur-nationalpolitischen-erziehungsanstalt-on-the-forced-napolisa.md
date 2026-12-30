@@ -29,4 +29,4 @@ Ultimately, we can see the erosion and Nazification of these schools’ Christia
 
 
 
-A full version of this paper, entitled ['"*Wanderer, kommst du nach Pforta…*": The tension between Classical tradition and the demands of a Nazi elite-school education at Schulpforta and Ilfeld, 1934–1945'](http://wordpress-migration.local/work/2012/12/01/wanderer-kommst-du-nach-pforta-the-tension-between-classical-tradition-and-the-demands-of-a-nazi-elite-school-education-at-schulpforta-and-ilfeld-1934-1945/) has been published in *European Review of History / revue européenne d'histoire* 20 (4), 2013, pp. 581-609.
+A full version of this paper, entitled ['"*Wanderer, kommst du nach Pforta…*": The tension between Classical tradition and the demands of a Nazi elite-school education at Schulpforta and Ilfeld, 1934–1945'](/blog/wanderer-kommst-du-nach-pforta-the-tension-between-classical-tradition-and-the-demands-of-a-nazi-elite-school-education-at-schulpforta-and-ilfeld-1934-1945) has been published in *European Review of History / revue européenne d'histoire* 20 (4), 2013, pp. 581-609.

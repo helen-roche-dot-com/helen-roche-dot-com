@@ -13,4 +13,4 @@ Invited paper, presented at the [Modern German History Seminar](https://www.hist
 
 
 
-Material from this research has now been published in Helen’s monograph *[The Third Reich’s Elite Schools: A History of the Napolas](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/)*.
+Material from this research has now been published in Helen’s monograph *[The Third Reich’s Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)*.

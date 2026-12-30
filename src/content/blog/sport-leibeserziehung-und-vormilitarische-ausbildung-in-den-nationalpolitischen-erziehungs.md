@@ -52,4 +52,4 @@ Above all, the article argues that the NPEA provided a sphere within which the N
 
 
 
-[This article forms part of a long-standing research project on the history of the *Nationalpolitische Erziehungsanstalten*.](http://wordpress-migration.local/work/2015/08/12/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas/)
+[This article forms part of a long-standing research project on the history of the *Nationalpolitische Erziehungsanstalten*.](/blog/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas)

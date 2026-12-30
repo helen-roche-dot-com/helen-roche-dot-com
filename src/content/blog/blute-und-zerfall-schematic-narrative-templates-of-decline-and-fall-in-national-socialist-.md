@@ -28,4 +28,4 @@ This paper will systematically apply Wertsch’s theory to the representations o
 
 
 
-An article based on this paper has now been published in a volume entitled[*The Persistence of Race: Continuity and Change in Germany from the Wilhelmine Empire to National Socialism*](http://wordpress-migration.local/work/2017/10/29/blute-und-zerfall-schematic-narrative-templates-of-decline-and-fall-in-volkisch-and-national-socialist-racial-ideology/), ed. Lara Day, Oliver Haag (Oxford 2017).
+An article based on this paper has now been published in a volume entitled[*The Persistence of Race: Continuity and Change in Germany from the Wilhelmine Empire to National Socialism*](/blog/blute-und-zerfall-schematic-narrative-templates-of-decline-and-fall-in-volkisch-and-national-socialist-racial-ideology), ed. Lara Day, Oliver Haag (Oxford 2017).

@@ -122,7 +122,7 @@ In sum, although *The Classical Debt* could hardly be the fruit of years of meti
 
 
 
-**[4]** For more on this, see e.g. Marco Hillemann and Tobias Roth (eds.), [*Wilhelm Müller und der Philhellenismus*](http://wordpress-migration.local/work/2013/03/09/review-of-marco-hillemann-and-tobias-roth-eds-wilhelm-muller-und-der-philhellenismus/) (Berlin: Frank & Timme, 2015); also more generally Helen Roche, [‘The Peculiarities of German Philhellenism’](https://doi.org/10.1017/S0018246X17000322), *The Historical Journal* (print version forthcoming).
+**[4]** For more on this, see e.g. Marco Hillemann and Tobias Roth (eds.), [*Wilhelm Müller und der Philhellenismus*](/blog/review-of-marco-hillemann-and-tobias-roth-eds-wilhelm-muller-und-der-philhellenismus) (Berlin: Frank & Timme, 2015); also more generally Helen Roche, [‘The Peculiarities of German Philhellenism’](https://doi.org/10.1017/S0018246X17000322), *The Historical Journal* (print version forthcoming).
 
 
 

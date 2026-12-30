@@ -11,7 +11,7 @@ On 17 February 2016, Helen Roche and Yvonne Zivkovic hosted Lucy Cavendish Colle
 
 
 
-Helen's talk, entitled '**Childhood under Nazism: The Challenges of Using Eyewitness Testimony**', explored the oral history research undertaken for her current book project, [*The Third Reich's Elite Schools: A History of the Napolas*](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/).
+Helen's talk, entitled '**Childhood under Nazism: The Challenges of Using Eyewitness Testimony**', explored the oral history research undertaken for her current book project, [*The Third Reich's Elite Schools: A History of the Napolas*](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas).
 
 
 

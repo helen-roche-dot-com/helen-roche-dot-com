@@ -17,4 +17,4 @@ In 1936, a group of pupils from NPEA Oranienstein, one of the Third Reich's elit
 
 
 
-An article focusing on these exchange programmes has recently been published in [*Angermion: Yearbook for Anglo-German Literary Criticism, Intellectual History and Cultural Transfers / Jahrbuch für britisch-deutsche Kulturbeziehungen*](http://wordpress-migration.local/work/2013/10/23/zwischen-freundschaft-und-feindschaft-exploring-relationships-between-pupils-at-the-napolas-and-british-public-schoolboys/) 6, 2013, pp. 101-126.
+An article focusing on these exchange programmes has recently been published in [*Angermion: Yearbook for Anglo-German Literary Criticism, Intellectual History and Cultural Transfers / Jahrbuch für britisch-deutsche Kulturbeziehungen*](/blog/zwischen-freundschaft-und-feindschaft-exploring-relationships-between-pupils-at-the-napolas-and-british-public-schoolboys) 6, 2013, pp. 101-126.

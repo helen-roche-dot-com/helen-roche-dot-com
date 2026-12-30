@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2022-02-09'
 ---
 
-Since its publication on 11 November 2021, Helen's book *[The Third Reich's Elite Schools: A History of the Napolas](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/)* has received widespread attention in the national and international media, including features in *The Times*, *The Guardian*, *The Telegraph*, and interviews on the BBC, Scottish and Irish National Radio.
+Since its publication on 11 November 2021, Helen's book *[The Third Reich's Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)* has received widespread attention in the national and international media, including features in *The Times*, *The Guardian*, *The Telegraph*, and interviews on the BBC, Scottish and Irish National Radio.
 
 
 

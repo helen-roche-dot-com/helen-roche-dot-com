@@ -20,4 +20,4 @@ Nazified authors tended to see the ‘great’ eighteenth-century philhellenists
 
 
 
-An article based on this talk, entitled ['"Anti-Enlightenment": National Socialist educators' troubled relationship with humanism and the philhellenist tradition'](http://wordpress-migration.local/work/2012/11/05/anti-enlightenment-national-socialist-educators-troubled-relationship-with-humanism-and-the-philhellenist-tradition-2/) has now been published in *Publications of the English Goethe Society* 82(3), 2013, pp. 193-207.
+An article based on this talk, entitled ['"Anti-Enlightenment": National Socialist educators' troubled relationship with humanism and the philhellenist tradition'](/blog/anti-enlightenment-national-socialist-educators-troubled-relationship-with-humanism-and-the-philhellenist-tradition-2) has now been published in *Publications of the English Goethe Society* 82(3), 2013, pp. 193-207.

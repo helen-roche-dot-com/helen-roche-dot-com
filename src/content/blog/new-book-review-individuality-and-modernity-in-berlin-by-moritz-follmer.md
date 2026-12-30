@@ -15,4 +15,4 @@ Every month, the blog features a a review of a work which has some connection wi
 
 
 
-[To read the review in its entirety, click here.](http://wordpress-migration.local/work/2013/05/16/totalitarian-individualism-berliners-under-the-microscope-from-weimar-to-the-wall/)
+[To read the review in its entirety, click here.](/blog/totalitarian-individualism-berliners-under-the-microscope-from-weimar-to-the-wall)

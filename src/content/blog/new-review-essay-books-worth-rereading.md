@@ -11,4 +11,4 @@ Helen's review essay, ['Books worth (re)reading'](http://www.tandfonline.com/doi
 
 
 
-[You can read the review in its entirety by clicking here.](http://wordpress-migration.local/work/2013/01/23/books-worth-rereading/)
+[You can read the review in its entirety by clicking here.](/blog/books-worth-rereading)

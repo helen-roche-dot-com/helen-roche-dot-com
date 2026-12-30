@@ -33,8 +33,8 @@ What did being a cadet mean to these authors, and what were the traits which cha
 
 
 
-An essay based on this talk has now been published in [*Books for Boys: Nation, Literacy and the First World War*](http://wordpress-migration.local/work/2014/09/16/kadettengeschichten-exploring-the-prussian-cadet-school-story/), ed. Simon James, Durham 2014, pp. 20-25.
+An essay based on this talk has now been published in [*Books for Boys: Nation, Literacy and the First World War*](/blog/kadettengeschichten-exploring-the-prussian-cadet-school-story), ed. Simon James, Durham 2014, pp. 20-25.
 
 
 
-A longer article based on this talk, entitled ['Kadettengeschichten: The Siren Call of Militarism in the Prussian Cadet-School Story'](http://wordpress-migration.local/work/2025/07/26/kadettengeschichten-the-siren-call-of-militarism-in-the-prussian-cadet-school-story/), has also been published in *The German National Imagination from the Early Modern Period to the Present: Cultural Identities in a Changing Landscape. Essays for Joachim Whaley*, ed. Charlotte Woodford, Anita Bunyan, and Margarete Tiessen, Cambridge (Legenda Press), 2025, pp. 96-112.
+A longer article based on this talk, entitled ['Kadettengeschichten: The Siren Call of Militarism in the Prussian Cadet-School Story'](/blog/kadettengeschichten-the-siren-call-of-militarism-in-the-prussian-cadet-school-story), has also been published in *The German National Imagination from the Early Modern Period to the Present: Cultural Identities in a Changing Landscape. Essays for Joachim Whaley*, ed. Charlotte Woodford, Anita Bunyan, and Margarete Tiessen, Cambridge (Legenda Press), 2025, pp. 96-112.

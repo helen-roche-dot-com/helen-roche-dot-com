@@ -11,4 +11,4 @@ Helen's review of Martin Gutmann's monograph *[Building a Nazi Europe: The SS's 
 
 
 
-[To read the review in its entirety, click here.](http://wordpress-migration.local/work/2021/01/07/review-of-building-a-nazi-europe/)
+[To read the review in its entirety, click here.](/blog/review-of-building-a-nazi-europe)

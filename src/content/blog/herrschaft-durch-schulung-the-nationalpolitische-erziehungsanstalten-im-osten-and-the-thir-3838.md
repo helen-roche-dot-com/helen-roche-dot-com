@@ -24,7 +24,7 @@ Using case studies such as NPEA Wartheland, NPEA Sudetenland, and NPEA Bohemia, 
 
 
 
-An article based on this paper has now been published in [*Nationalsozialismus und Regionalbewusstsein im östlichen Europa. *Ideologie, Machtausbau, Beharrung**](http://wordpress-migration.local/work/2016/02/15/herrschaft-durch-schulung-the-nationalpolitische-erziehungsanstalten-im-osten-and-the-third-reichs-germanising-mission/) (*Regionen des östlichen Europas im 20. Jahrhundert* Bd. 3), ed. Burkhard Olschowsky, Ingo Loose, Berlin (De Gruyter) 2016, pp. 128-151.
+An article based on this paper has now been published in [*Nationalsozialismus und Regionalbewusstsein im östlichen Europa. *Ideologie, Machtausbau, Beharrung**](/blog/herrschaft-durch-schulung-the-nationalpolitische-erziehungsanstalten-im-osten-and-the-third-reichs-germanising-mission) (*Regionen des östlichen Europas im 20. Jahrhundert* Bd. 3), ed. Burkhard Olschowsky, Ingo Loose, Berlin (De Gruyter) 2016, pp. 128-151.
 
 
 

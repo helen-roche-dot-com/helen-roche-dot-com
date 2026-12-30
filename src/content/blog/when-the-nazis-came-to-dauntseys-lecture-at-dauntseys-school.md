@@ -8,7 +8,7 @@ draft: false
 updatedAt: '2021-11-02'
 ---
 
-On 18 November 2014, Helen gave a lecture, entitled ['When the Nazis came to Dauntsey's'](http://wordpress-migration.local/work/2014/11/10/when-the-nazis-came-to-dauntseys/), to the 4th and 5th Form History Society and other interested members of the school community at Dauntsey's School, West Lavington, Wiltshire. The event was organised by Ben Sandell, the Head of History at Dauntsey's.
+On 18 November 2014, Helen gave a lecture, entitled ['When the Nazis came to Dauntsey's'](/blog/when-the-nazis-came-to-dauntseys), to the 4th and 5th Form History Society and other interested members of the school community at Dauntsey's School, West Lavington, Wiltshire. The event was organised by Ben Sandell, the Head of History at Dauntsey's.
 
 
 

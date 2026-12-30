@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-On 16 January 2015, Helen presented a paper entitled ['The Challenges of Engaging with Childhood under the Nazi Regime'](http://wordpress-migration.local/work/2015/01/09/the-challenges-of-engaging-with-childhood-under-the-nazi-regime/) at a conference on 'Challenges in the History of Childhood', Queen Mary, University of London.
+On 16 January 2015, Helen presented a paper entitled ['The Challenges of Engaging with Childhood under the Nazi Regime'](/blog/the-challenges-of-engaging-with-childhood-under-the-nazi-regime) at a conference on 'Challenges in the History of Childhood', Queen Mary, University of London.
 
 
 

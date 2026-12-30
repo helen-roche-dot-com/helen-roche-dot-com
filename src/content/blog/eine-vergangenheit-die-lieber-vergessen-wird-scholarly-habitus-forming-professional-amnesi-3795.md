@@ -12,4 +12,4 @@ Presented at an expert workshop entitled ['A Fresh Look Backwards: "Scholarly Fo
 
 
 
-An article based on this talk has now been published in **[History of Humanities](http://wordpress-migration.local/work/2020/09/25/eine-vergangenheit-die-lieber-vergessen-wird-scholarly-habitus-forming-professional-amnesia-and-postwar-engagement-with-nazi-classical-scholarship/)** 5 (1), 2020.
+An article based on this talk has now been published in **[History of Humanities](/blog/eine-vergangenheit-die-lieber-vergessen-wird-scholarly-habitus-forming-professional-amnesia-and-postwar-engagement-with-nazi-classical-scholarship)** 5 (1), 2020.

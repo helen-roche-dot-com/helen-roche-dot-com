@@ -16,4 +16,4 @@ The prize, which is awarded by the journal's editorial board, is intended to sho
 
 
 
-[To read an abstract of the article, click here.](http://wordpress-migration.local/work/2015/09/08/surviving-stunde-null-narrating-the-fate-of-nazi-elite-school-pupils-during-the-collapse-of-the-third-reich/)
+[To read an abstract of the article, click here.](/blog/surviving-stunde-null-narrating-the-fate-of-nazi-elite-school-pupils-during-the-collapse-of-the-third-reich)

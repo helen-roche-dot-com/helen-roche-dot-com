@@ -24,4 +24,4 @@ This paper aims to explore the ways in which cadets’ partial estrangement from
 
 
 
-An article based on this paper, ['"*Spartanische Pädagogik deutscher Art*": The Influence of Sparta on the Royal Prussian Cadet-Schools (1818-1920)'](http://wordpress-migration.local/work/2012/01/10/spartanische-padagogik-deutscher-art-the-influence-of-sparta-on-the-royal-prussian-cadet-schools-1818-1920/), has now been published in an edited volume entitled *Das antike Sparta*, ed. Anton Powell, Vassiliki Pothou (Stuttgart, 2017), pp. 157-80.
+An article based on this paper, ['"*Spartanische Pädagogik deutscher Art*": The Influence of Sparta on the Royal Prussian Cadet-Schools (1818-1920)'](/blog/spartanische-padagogik-deutscher-art-the-influence-of-sparta-on-the-royal-prussian-cadet-schools-1818-1920), has now been published in an edited volume entitled *Das antike Sparta*, ed. Anton Powell, Vassiliki Pothou (Stuttgart, 2017), pp. 157-80.

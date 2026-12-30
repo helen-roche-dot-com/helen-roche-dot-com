@@ -8,7 +8,7 @@ draft: false
 updatedAt: '2021-11-08'
 ---
 
-in *[Brill's Companion to the Classics, Fascist Italy and Nazi Germany](http://wordpress-migration.local/work/2012/12/01/brills-companion-to-the-classics-fascist-italy-and-nazi-germany/)*, ed. Helen Roche, Kyriakos Demetriou, Leiden (Brill) 2018, pp. 3-28.
+in *[Brill's Companion to the Classics, Fascist Italy and Nazi Germany](/blog/brills-companion-to-the-classics-fascist-italy-and-nazi-germany)*, ed. Helen Roche, Kyriakos Demetriou, Leiden (Brill) 2018, pp. 3-28.
 
 
 
@@ -20,4 +20,4 @@ This introduction to *Brill's Companion to the Classics, Fascist Italy and Nazi 
 
 
 
-The ideas in this introduction have been more fully explored in a recent article in *[Fascism: Journal of Comparative Fascist Studies](http://wordpress-migration.local/work/2019/12/17/mussolinis-third-rome-hitlers-third-reich-and-the-allure-of-antiquity-classicizing-chronopolitics-as-a-remedy-for-unstable-national-identity/)*.
+The ideas in this introduction have been more fully explored in a recent article in *[Fascism: Journal of Comparative Fascist Studies](/blog/mussolinis-third-rome-hitlers-third-reich-and-the-allure-of-antiquity-classicizing-chronopolitics-as-a-remedy-for-unstable-national-identity)*.

@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-*Hindsight in Greek and Roman History*, edited by Anton Powell, to which Helen contributed a chapter entitled ['Spartan Supremacy: A "Possession for Ever"? Early fourth-century expectations of enduring ascendancy'](http://wordpress-migration.local/work/2012/06/03/spartan-supremacy-a-possession-for-ever-early-fourth-century-expectations-of-enduring-ascendancy/) has recently received a favourable review in the German online journal *Sehepunkte: Rezensionsjournal für die Geisteswissenschaften*.
+*Hindsight in Greek and Roman History*, edited by Anton Powell, to which Helen contributed a chapter entitled ['Spartan Supremacy: A "Possession for Ever"? Early fourth-century expectations of enduring ascendancy'](/blog/spartan-supremacy-a-possession-for-ever-early-fourth-century-expectations-of-enduring-ascendancy) has recently received a favourable review in the German online journal *Sehepunkte: Rezensionsjournal für die Geisteswissenschaften*.
 
 
 

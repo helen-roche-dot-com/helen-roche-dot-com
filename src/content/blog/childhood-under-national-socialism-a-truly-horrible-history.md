@@ -28,4 +28,4 @@ Drawing upon freshly-elicited eyewitness material, this paper analyses the depol
 
 
 
-Material from this research has now been published in Chapter 12 of Helen’s monograph *[The Third Reich's Elite Schools: A History of the Napolas](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/)*.
+Material from this research has now been published in Chapter 12 of Helen’s monograph *[The Third Reich's Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)*.

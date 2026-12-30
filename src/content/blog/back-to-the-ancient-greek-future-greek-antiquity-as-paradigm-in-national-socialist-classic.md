@@ -21,4 +21,4 @@ We cannot speak of one systematic ideological drive here, but rather of a contin
 
 
 
-This paper draws on material previously published in *[Publications of the English Goethe Society](http://wordpress-migration.local/work/2012/11/05/anti-enlightenment-national-socialist-educators-troubled-relationship-with-humanism-and-the-philhellenist-tradition-2/)* and *[Brill’s Companion to the Classics, Fascist Italy, and Nazi Germany](http://wordpress-migration.local/work/2017/10/30/classics-and-education-in-the-third-reich-die-alten-sprachen-and-the-nazification-of-latin-and-greek-teaching-in-secondary-schools/)*.
+This paper draws on material previously published in *[Publications of the English Goethe Society](/blog/anti-enlightenment-national-socialist-educators-troubled-relationship-with-humanism-and-the-philhellenist-tradition-2)* and *[Brill’s Companion to the Classics, Fascist Italy, and Nazi Germany](/blog/classics-and-education-in-the-third-reich-die-alten-sprachen-and-the-nazification-of-latin-and-greek-teaching-in-secondary-schools)*.

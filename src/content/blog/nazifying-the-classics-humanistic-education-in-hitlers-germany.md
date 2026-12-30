@@ -17,4 +17,4 @@ Focusing upon a specific corpus of articles published in *Die Alten Sprachen*, t
 
 
 
-An article based on this talk has been published in in *[Brill’s Companion to the Classics, Fascist Italy and Nazi Germany](http://wordpress-migration.local/work/2017/10/30/classics-and-education-in-the-third-reich-die-alten-sprachen-and-the-nazification-of-latin-and-greek-teaching-in-secondary-schools/)*, ed. Helen Roche, Kyriakos Demetriou, Leiden (Brill 2018), pp. 283-63.
+An article based on this talk has been published in in *[Brill’s Companion to the Classics, Fascist Italy and Nazi Germany](/blog/classics-and-education-in-the-third-reich-die-alten-sprachen-and-the-nazification-of-latin-and-greek-teaching-in-secondary-schools)*, ed. Helen Roche, Kyriakos Demetriou, Leiden (Brill 2018), pp. 283-63.

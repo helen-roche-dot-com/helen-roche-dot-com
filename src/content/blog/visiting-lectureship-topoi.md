@@ -15,4 +15,4 @@ On 27 June 2013, Helen gave a lecture to members of TOPOI on "Thermopylaean Topo
 
 
 
-[For more information about the lecture, click here.](http://wordpress-migration.local/work/2013/06/22/wanderer-kommst-du-nach-sparta-oder-nach-stalingrad-thermopylaean-topoi-in-the-twentieth-century-imagination/)
+[For more information about the lecture, click here.](/blog/wanderer-kommst-du-nach-sparta-oder-nach-stalingrad-thermopylaean-topoi-in-the-twentieth-century-imagination)

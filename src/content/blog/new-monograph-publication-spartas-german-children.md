@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-A monograph based on Helen's doctoral research, entitled [*Sparta's German Children: The ideal of ancient Sparta in the Royal Prussian Cadet-Corps, 1818-1920, and in National Socialist elite schools (the Napolas), 1933-1945*](http://wordpress-migration.local/work/2012/12/02/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945/), has just been published by the Classical Press of Wales.
+A monograph based on Helen's doctoral research, entitled [*Sparta's German Children: The ideal of ancient Sparta in the Royal Prussian Cadet-Corps, 1818-1920, and in National Socialist elite schools (the Napolas), 1933-1945*](/blog/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945), has just been published by the Classical Press of Wales.
 
 
 
@@ -23,4 +23,4 @@ Helen Roche is the first to examine this still sensitive topic systematically an
 
 
 
-[For more information on this research project, click here.](http://wordpress-migration.local/work/2015/08/10/phd-research-project-personal-and-political-appropriations-of-sparta-in-german-elite-education-during-the-19th-and-20th-centuries/)
+[For more information on this research project, click here.](/blog/phd-research-project-personal-and-political-appropriations-of-sparta-in-german-elite-education-during-the-19th-and-20th-centuries)

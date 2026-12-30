@@ -25,4 +25,4 @@ This paper explores the ways in which patriotic feeling and the prospect of a ma
 
 
 
-An essay based on this talk, entitled ['Kadettengeschichten: The Siren Call of Militarism in the Prussian Cadet-School Story'](http://wordpress-migration.local/work/2025/07/26/kadettengeschichten-the-siren-call-of-militarism-in-the-prussian-cadet-school-story/), has now been published in *The German National Imagination from the Early Modern Period to the Present: Cultural Identities in a Changing Landscape. Essays for Joachim Whaley*, ed. Charlotte Woodford, Anita Bunyan, and Margarete Tiessen, Cambridge (Legenda Press), 2025, pp. 96-112.
+An essay based on this talk, entitled ['Kadettengeschichten: The Siren Call of Militarism in the Prussian Cadet-School Story'](/blog/kadettengeschichten-the-siren-call-of-militarism-in-the-prussian-cadet-school-story), has now been published in *The German National Imagination from the Early Modern Period to the Present: Cultural Identities in a Changing Landscape. Essays for Joachim Whaley*, ed. Charlotte Woodford, Anita Bunyan, and Margarete Tiessen, Cambridge (Legenda Press), 2025, pp. 96-112.

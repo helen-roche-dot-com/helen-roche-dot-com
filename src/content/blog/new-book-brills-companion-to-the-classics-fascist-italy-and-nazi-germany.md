@@ -8,7 +8,7 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-[*Brill's Companion to the Classics, Fascist Italy and Nazi Germany*](http://wordpress-migration.local/work/2012/12/01/brills-companion-to-the-classics-fascist-italy-and-nazi-germany/), edited by Helen Roche and Kyriakos Demetriou, has just been published by Brill.
+[*Brill's Companion to the Classics, Fascist Italy and Nazi Germany*](/blog/brills-companion-to-the-classics-fascist-italy-and-nazi-germany), edited by Helen Roche and Kyriakos Demetriou, has just been published by Brill.
 
 
 
@@ -16,4 +16,4 @@ The volume provides the first ever guide to the manifold uses and reinterpretati
 
 
 
-[For more information and a table of contents, click here.](http://wordpress-migration.local/work/2012/12/01/brills-companion-to-the-classics-fascist-italy-and-nazi-germany/)
+[For more information and a table of contents, click here.](/blog/brills-companion-to-the-classics-fascist-italy-and-nazi-germany)

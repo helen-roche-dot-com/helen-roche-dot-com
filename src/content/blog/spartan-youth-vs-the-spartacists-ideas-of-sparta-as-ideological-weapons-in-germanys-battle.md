@@ -8,7 +8,7 @@ draft: false
 updatedAt: '2023-11-22'
 ---
 
-Presented at the first [Annual Meeting of Postgraduates in Reception of the Ancient World (AMPRAW)](http://wordpress-migration.local/work/2012/01/15/spartan-youth-vs-the-spartacists-ideas-of-sparta-as-ideological-weapons-in-germanys-battle-against-social-democracy-1900-1925/), University College London, 16 December 2011.
+Presented at the first [Annual Meeting of Postgraduates in Reception of the Ancient World (AMPRAW)](/blog/spartan-youth-vs-the-spartacists-ideas-of-sparta-as-ideological-weapons-in-germanys-battle-against-social-democracy-1900-1925), University College London, 16 December 2011.
 
 
 
@@ -36,4 +36,4 @@ This paper explores the ideological struggle over the ‘true’ meaning and val
 
 
 
-A monograph based on this research project, entitled [*Sparta’s German Children. The ideal of ancient Sparta in the Royal Prussian Cadet-Corps, 1818-1920, and in National Socialist elite schools (the Napolas), 1933-1945*](http://wordpress-migration.local/work/2012/12/02/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945/)*,* has now been published by the Classical Press of Wales.
+A monograph based on this research project, entitled [*Sparta’s German Children. The ideal of ancient Sparta in the Royal Prussian Cadet-Corps, 1818-1920, and in National Socialist elite schools (the Napolas), 1933-1945*](/blog/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945)*,* has now been published by the Classical Press of Wales.

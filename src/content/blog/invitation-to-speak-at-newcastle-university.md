@@ -8,4 +8,4 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-On 24 January 2020, Helen presented a paper entitled [‘Back to the Ancient Greek Future? Greek Antiquity as Paradigm in National Socialist Classical Education’](http://wordpress-migration.local/work/2020/01/24/back-to-the-ancient-greek-future-greek-antiquity-as-paradigm-in-national-socialist-classical-education/) at an international conference on 'Writing Ancient History in the Interwar Period', Newcastle University.
+On 24 January 2020, Helen presented a paper entitled [‘Back to the Ancient Greek Future? Greek Antiquity as Paradigm in National Socialist Classical Education’](/blog/back-to-the-ancient-greek-future-greek-antiquity-as-paradigm-in-national-socialist-classical-education) at an international conference on 'Writing Ancient History in the Interwar Period', Newcastle University.

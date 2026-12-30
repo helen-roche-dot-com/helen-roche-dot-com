@@ -21,8 +21,8 @@ Often, these men's reflections, whether private or public, touch upon the idea o
 
 
 
-Some initial findings of this research have already been published in German in a piece entitled ['Antisemitismus und Eliteerziehung in den Nationalpolitischen Erziehungsanstalten'](http://wordpress-migration.local/work/2017/10/31/antisemitismus-und-eliteerziehung-in-den-nationalpolitischen-erziehungsanstalten/), *Stiftung niedersächsische Gedenkstätten – Jahresbericht: Schwerpunktthema – Kindheit im Nationalsozialismus* (2017), pp. 12-17.
+Some initial findings of this research have already been published in German in a piece entitled ['Antisemitismus und Eliteerziehung in den Nationalpolitischen Erziehungsanstalten'](/blog/antisemitismus-und-eliteerziehung-in-den-nationalpolitischen-erziehungsanstalten), *Stiftung niedersächsische Gedenkstätten – Jahresbericht: Schwerpunktthema – Kindheit im Nationalsozialismus* (2017), pp. 12-17.
 
 
 
-A full-length article based on this lecture, entitled ['"*Der Versuch einer Antwort, warum ich von Auschwitz nichts wußte"*: The evolution of Napola-pupils' responses to the Holocaust'](http://wordpress-migration.local/work/2013/05/12/why-we-knew-nothing-about-auschwitz-former-nazi-elite-school-pupils-attempts-to-come-to-terms-with-the-holocaust/), is forthcoming in a volume entitled *Früher/später: Zeugnisse in der Zeit*, ed. A.S. Sarhangi, A. Bothe.
+A full-length article based on this lecture, entitled ['"*Der Versuch einer Antwort, warum ich von Auschwitz nichts wußte"*: The evolution of Napola-pupils' responses to the Holocaust'](/blog/why-we-knew-nothing-about-auschwitz-former-nazi-elite-school-pupils-attempts-to-come-to-terms-with-the-holocaust), is forthcoming in a volume entitled *Früher/später: Zeugnisse in der Zeit*, ed. A.S. Sarhangi, A. Bothe.

@@ -114,7 +114,7 @@ Nevertheless, despite these deficiencies, this is ultimately a work which demand
 
 
 
-**[2]** For more on this, see e.g. H.B.E. Roche, [*Sparta’s German Children: The ideal of ancient Sparta in the Royal Prussian Cadet Corps, 1818-1920, and in National Socialist elite-schools (the Napolas), 1933-1945*](http://wordpress-migration.local/work/2012/12/02/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945/), Swansea 2013, pp. 16, 22-5, 188-245; also H.B.E. Roche, [‘“Anti-Enlightenment”: National Socialist educators’ troubled relationship with humanism and the philhellenist tradition’](http://wordpress-migration.local/work/2012/11/05/anti-enlightenment-national-socialist-educators-troubled-relationship-with-humanism-and-the-philhellenist-tradition-2/), *Publications of the English Goethe Society*, 82.3, 2013, pp. 193-207.
+**[2]** For more on this, see e.g. H.B.E. Roche, [*Sparta’s German Children: The ideal of ancient Sparta in the Royal Prussian Cadet Corps, 1818-1920, and in National Socialist elite-schools (the Napolas), 1933-1945*](/blog/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945), Swansea 2013, pp. 16, 22-5, 188-245; also H.B.E. Roche, [‘“Anti-Enlightenment”: National Socialist educators’ troubled relationship with humanism and the philhellenist tradition’](/blog/anti-enlightenment-national-socialist-educators-troubled-relationship-with-humanism-and-the-philhellenist-tradition-2), *Publications of the English Goethe Society*, 82.3, 2013, pp. 193-207.
 
 
 

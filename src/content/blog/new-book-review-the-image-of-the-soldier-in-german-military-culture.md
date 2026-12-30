@@ -11,4 +11,4 @@ Helen's review of Paul Fox's [*The Image of the Soldier in German Military Cultu
 
 
 
-[To read the review in its entirety, click here.](http://wordpress-migration.local/work/2020/09/07/review-of-paul-fox-the-image-of-the-soldier-in-german-military-culture/)
+[To read the review in its entirety, click here.](/blog/review-of-paul-fox-the-image-of-the-soldier-in-german-military-culture)

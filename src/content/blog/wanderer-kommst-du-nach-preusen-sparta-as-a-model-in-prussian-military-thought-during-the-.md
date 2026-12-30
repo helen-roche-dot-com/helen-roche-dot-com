@@ -25,4 +25,4 @@ It is suggested that we can see this idealisation of and identification with Spa
 
 
 
-A full version of this paper, entitled ['"Go, tell the Prussians...": The Spartan paradigm in Prussian military thought during the long nineteenth century'](http://wordpress-migration.local/work/2012/06/02/go-tell-the-prussians-the-spartan-paradigm-in-prussian-military-thought-during-the-long-nineteenth-century/), has been published in *New Voices in Classical Reception Studies* ejournal, Issue 7 (2012), pp. 25-39.
+A full version of this paper, entitled ['"Go, tell the Prussians...": The Spartan paradigm in Prussian military thought during the long nineteenth century'](/blog/go-tell-the-prussians-the-spartan-paradigm-in-prussian-military-thought-during-the-long-nineteenth-century), has been published in *New Voices in Classical Reception Studies* ejournal, Issue 7 (2012), pp. 25-39.

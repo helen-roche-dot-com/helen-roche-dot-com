@@ -36,7 +36,7 @@ Thus far, *Sparta's German Children* has received reviews (all favourable) in th
 
 
 
-[For more information on the doctoral research project on which the book is based, click here.](http://wordpress-migration.local/work/2015/08/10/phd-research-project-personal-and-political-appropriations-of-sparta-in-german-elite-education-during-the-19th-and-20th-centuries/)
+[For more information on the doctoral research project on which the book is based, click here.](/blog/phd-research-project-personal-and-political-appropriations-of-sparta-in-german-elite-education-during-the-19th-and-20th-centuries)
 
 
 

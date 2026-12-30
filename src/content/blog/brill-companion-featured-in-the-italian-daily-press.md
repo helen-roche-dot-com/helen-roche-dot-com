@@ -8,7 +8,7 @@ draft: false
 updatedAt: '2021-11-07'
 ---
 
-On 11 February 2018, Italian daily paper *Il Manifesto* featured [*Brill's Companion to the Classics, Fascist Italy and Nazi Germany*](http://wordpress-migration.local/work/2012/12/01/brills-companion-to-the-classics-fascist-italy-and-nazi-germany/) in an article entitled 'L'antichità smontata e ricomposta: Nazismo/Fascismo - un "Companion" da Brill'.
+On 11 February 2018, Italian daily paper *Il Manifesto* featured [*Brill's Companion to the Classics, Fascist Italy and Nazi Germany*](/blog/brills-companion-to-the-classics-fascist-italy-and-nazi-germany) in an article entitled 'L'antichità smontata e ricomposta: Nazismo/Fascismo - un "Companion" da Brill'.
 
 
 

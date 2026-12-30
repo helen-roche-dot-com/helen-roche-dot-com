@@ -12,7 +12,7 @@ Guest lecture, presented to the [*Forschungskolloquium der Abteilung Historische
 
 
 
-This lecture gave a brief overview of the content of Helen's first book, [*Sparta's German Children*](http://wordpress-migration.local/work/2012/12/02/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945/), looking at the important role which the Spartan paradigm played in the personal lives of both Prussian cadets and Napola pupils, as well as the ways in which perceptions of Sparta were integrated into contemporary political attitudes and debates concerning both types of institution.
+This lecture gave a brief overview of the content of Helen's first book, [*Sparta's German Children*](/blog/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945), looking at the important role which the Spartan paradigm played in the personal lives of both Prussian cadets and Napola pupils, as well as the ways in which perceptions of Sparta were integrated into contemporary political attitudes and debates concerning both types of institution.
 
 
 
@@ -28,4 +28,4 @@ Through correspondence and conversation with over sixty octogenarian ex-pupils o
 
 
 
-A monograph based on this research project, entitled [*Sparta's German Children. The ideal of ancient Sparta in the Royal Prussian Cadet-Corps, 1818-1920, and in National Socialist elite schools (the Napolas), 1933-1945*](http://wordpress-migration.local/work/2012/12/02/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945/)*,* has been published by the Classical Press of Wales.
+A monograph based on this research project, entitled [*Sparta's German Children. The ideal of ancient Sparta in the Royal Prussian Cadet-Corps, 1818-1920, and in National Socialist elite schools (the Napolas), 1933-1945*](/blog/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945)*,* has been published by the Classical Press of Wales.

@@ -11,4 +11,4 @@ Helen's review of [*Contested Commemorations: Republican War Veterans and Weimar
 
 
 
-[To view the review in its entirety, click here.](http://wordpress-migration.local/work/2013/03/18/review-of-contested-commemorations-by-benjamin-ziemann/)
+[To view the review in its entirety, click here.](/blog/review-of-contested-commemorations-by-benjamin-ziemann)

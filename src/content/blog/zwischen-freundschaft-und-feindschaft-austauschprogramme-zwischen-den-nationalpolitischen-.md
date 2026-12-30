@@ -20,4 +20,4 @@ Presented at the [11. Wissenschaftliches Symposium: Demokratie und Diktatur in D
 
 
 
-This paper is based on research for an article published in *[Angermion: Yearbook for Anglo-German Literary Criticism, Intellectual History and Cultural Transfers / Jahrbuch für britisch-deutsche Kulturbeziehungen](http://wordpress-migration.local/work/2013/10/23/zwischen-freundschaft-und-feindschaft-exploring-relationships-between-pupils-at-the-napolas-and-british-public-schoolboys/)*.
+This paper is based on research for an article published in *[Angermion: Yearbook for Anglo-German Literary Criticism, Intellectual History and Cultural Transfers / Jahrbuch für britisch-deutsche Kulturbeziehungen](/blog/zwischen-freundschaft-und-feindschaft-exploring-relationships-between-pupils-at-the-napolas-and-british-public-schoolboys)*.

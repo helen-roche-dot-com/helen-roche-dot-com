@@ -25,4 +25,4 @@ Using a variety of original source-material, this paper will explore some of the
 
 
 
-Some of this research has now been incorporated into an article entitled ['The Peculiarities of German Philhellenism'](http://wordpress-migration.local/work/2018/01/27/the-peculiarities-of-german-philhellenism/), *The Historical Journal* 61 (2), 2018, pp. 541-60.
+Some of this research has now been incorporated into an article entitled ['The Peculiarities of German Philhellenism'](/blog/the-peculiarities-of-german-philhellenism), *The Historical Journal* 61 (2), 2018, pp. 541-60.

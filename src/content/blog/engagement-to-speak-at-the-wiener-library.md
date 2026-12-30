@@ -12,4 +12,4 @@ On 24 May 2013, Helen gave a public lecture at the [Wiener Library for the Study
 
 
 
-[For more information about the lecture, please click here.](http://wordpress-migration.local/work/2013/05/12/why-we-knew-nothing-about-auschwitz-former-nazi-elite-school-pupils-attempts-to-come-to-terms-with-the-holocaust/)
+[For more information about the lecture, please click here.](/blog/why-we-knew-nothing-about-auschwitz-former-nazi-elite-school-pupils-attempts-to-come-to-terms-with-the-holocaust)

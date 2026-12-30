@@ -25,4 +25,4 @@ Using case studies such as NPEA Wartheland, NPEA Sudetenland, and NPEA Bohemia, 
 
 
 
-This paper draws on material previously published in *[Nationalsozialismus und Regionalbewusstsein im östlichen Europa. *Ideologie, Machtausbau, Beharrung*](http://wordpress-migration.local/work/2016/02/15/herrschaft-durch-schulung-the-nationalpolitische-erziehungsanstalten-im-osten-and-the-third-reichs-germanising-mission/)*, as well as on material now published in Chapter 8 of Helen’s monograph [*The Third Reich’s Elite Schools: A History of the Napolas*](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/) (OUP, 2021).
+This paper draws on material previously published in *[Nationalsozialismus und Regionalbewusstsein im östlichen Europa. *Ideologie, Machtausbau, Beharrung*](/blog/herrschaft-durch-schulung-the-nationalpolitische-erziehungsanstalten-im-osten-and-the-third-reichs-germanising-mission)*, as well as on material now published in Chapter 8 of Helen’s monograph [*The Third Reich’s Elite Schools: A History of the Napolas*](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas) (OUP, 2021).

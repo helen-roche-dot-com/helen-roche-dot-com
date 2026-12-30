@@ -28,4 +28,4 @@ Ultimately, we can see the erosion and Nazification of these schools’ Christia
 
 
 
-[This article forms part of a long-](http://wordpress-migration.local/work/2015/08/12/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas/)[standing](http://wordpress-migration.local/work/2015/08/12/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas/) [research project on the history of the *Nationalpolitische Erziehungsanstalten*.](http://wordpress-migration.local/work/2015/08/12/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas/)
+[This article forms part of a long-](/blog/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas)[standing](/blog/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas) [research project on the history of the *Nationalpolitische Erziehungsanstalten*.](/blog/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas)

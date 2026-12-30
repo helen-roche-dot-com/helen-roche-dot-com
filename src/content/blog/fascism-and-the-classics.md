@@ -13,4 +13,4 @@ Invited lecture, given at [Cranleigh School](https://www.cranleigh.org/), 1 Marc
 
 
 
-Material from this paper has been published in the introduction to [*Brill's Companion to the Classics, Fascist Italy and Nazi Germany*](http://wordpress-migration.local/work/2012/12/01/brills-companion-to-the-classics-fascist-italy-and-nazi-germany/), ed. Helen Roche and Kyriakos Demetriou (Leiden 2018).
+Material from this paper has been published in the introduction to [*Brill's Companion to the Classics, Fascist Italy and Nazi Germany*](/blog/brills-companion-to-the-classics-fascist-italy-and-nazi-germany), ed. Helen Roche and Kyriakos Demetriou (Leiden 2018).

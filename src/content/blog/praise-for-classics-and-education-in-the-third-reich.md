@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2021-11-08'
 ---
 
-Helen's article entitled ['Classics and Education in the Third Reich: "Die Alten Sprachen" and the Nazification of Latin- and Greek-teaching in secondary schools'](http://wordpress-migration.local/work/2017/10/30/classics-and-education-in-the-third-reich-die-alten-sprachen-and-the-nazification-of-latin-and-greek-teaching-in-secondary-schools/) has recently been praised in a review of *Brill's Companion to the Classics, Fascist Italy, and Nazi Germany* (2018), published in *The* *Classical Journal*.
+Helen's article entitled ['Classics and Education in the Third Reich: "Die Alten Sprachen" and the Nazification of Latin- and Greek-teaching in secondary schools'](/blog/classics-and-education-in-the-third-reich-die-alten-sprachen-and-the-nazification-of-latin-and-greek-teaching-in-secondary-schools) has recently been praised in a review of *Brill's Companion to the Classics, Fascist Italy, and Nazi Germany* (2018), published in *The* *Classical Journal*.
 
 
 

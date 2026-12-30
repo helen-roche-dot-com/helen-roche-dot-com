@@ -15,4 +15,4 @@ The article forms part of a special issue on *[The Legacy of Greek Political Tho
 
 
 
-[For more information and to read an abstract, click here.](http://wordpress-migration.local/work/2016/02/09/xenophon-and-the-nazis-a-case-study-in-the-politicisation-of-greek-thought-through-educational-propaganda/)
+[For more information and to read an abstract, click here.](/blog/xenophon-and-the-nazis-a-case-study-in-the-politicisation-of-greek-thought-through-educational-propaganda)

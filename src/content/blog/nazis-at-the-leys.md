@@ -16,4 +16,4 @@ The lecture took place at 1pm at the Gonville Hotel, Gonville Place, Cambridge.
 
 
 
-[To read a full account of the lecture, click here.](http://wordpress-migration.local/work/2015/07/31/lunchtime-lecture-at-the-cambridge-rotary-club/)
+[To read a full account of the lecture, click here.](/blog/lunchtime-lecture-at-the-cambridge-rotary-club)

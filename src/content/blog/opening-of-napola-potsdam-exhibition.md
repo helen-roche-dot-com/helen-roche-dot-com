@@ -11,4 +11,4 @@ On 7 May 2025, the exhibition on which Helen has been collaborating with [Brande
 
 
 
-You can read more about the exhibition [here](http://wordpress-migration.local/work/2025/05/25/napola-potsdam-exhibition-at-the-brandenburgische-landeszentrale-fur-politische-bildung/).
+You can read more about the exhibition [here](/blog/napola-potsdam-exhibition-at-the-brandenburgische-landeszentrale-fur-politische-bildung).

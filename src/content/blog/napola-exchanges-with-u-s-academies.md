@@ -17,4 +17,4 @@ This seminar explored the background to the exchanges which took place between A
 
 
 
-[This paper draws on material now published in Chapter 3 of Helen’s monograph *The Third Reich’s Elite Schools: A History of the Napolas* (OUP, 2021).](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/)
+[This paper draws on material now published in Chapter 3 of Helen’s monograph *The Third Reich’s Elite Schools: A History of the Napolas* (OUP, 2021).](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)

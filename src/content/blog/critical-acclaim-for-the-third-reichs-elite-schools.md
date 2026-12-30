@@ -8,11 +8,11 @@ draft: false
 updatedAt: '2024-10-10'
 ---
 
-Thus far, Helen's second book *[The Third Reich's Elite Schools: A History of the Napolas](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/)* has received critical acclaim in thirteen different periodicals, ranging from the *[Frankfurter Allgemeine Zeitung](https://www.faz.net/aktuell/feuilleton/buecher/totale-erziehung-helene-roches-geschichte-der-ns-eliteschulen-18025886.html)* to *[Historical Studies in Education](https://doi.org/10.32316/hse-rhe.vi0.5119).*
+Thus far, Helen's second book *[The Third Reich's Elite Schools: A History of the Napolas](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas)* has received critical acclaim in thirteen different periodicals, ranging from the *[Frankfurter Allgemeine Zeitung](https://www.faz.net/aktuell/feuilleton/buecher/totale-erziehung-helene-roches-geschichte-der-ns-eliteschulen-18025886.html)* to *[Historical Studies in Education](https://doi.org/10.32316/hse-rhe.vi0.5119).*
 
 
 
-You can find some highlights of these reviews below, as well as a full list [here](http://wordpress-migration.local/work/2021/10/26/the-third-reichs-elite-schools-a-history-of-the-napolas/).
+You can find some highlights of these reviews below, as well as a full list [here](/blog/the-third-reichs-elite-schools-a-history-of-the-napolas).
 
 
 

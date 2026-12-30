@@ -17,4 +17,4 @@ Anti-Italian stereotypes proved central to the defence strategy of German war cr
 
 
 
-[An article based on this research has now been published in *Ricerche Storiche.*](http://wordpress-migration.local/work/2023/12/09/italiani-cattiva-gente-anti-italian-stereotypes-and-the-obfuscation-of-war-crimes-in-german-perpetrator-narratives-from-the-italian-theatre-of-war/)
+[An article based on this research has now been published in *Ricerche Storiche.*](/blog/italiani-cattiva-gente-anti-italian-stereotypes-and-the-obfuscation-of-war-crimes-in-german-perpetrator-narratives-from-the-italian-theatre-of-war)

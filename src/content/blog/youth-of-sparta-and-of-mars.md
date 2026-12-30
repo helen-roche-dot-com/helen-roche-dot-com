@@ -7,7 +7,7 @@ draft: false
 updatedAt: '2021-11-04'
 ---
 
-On 12 April 2012, Helen presented a paper at the Classical Association annual conference, University of Exeter, entitled ['Youth of Sparta and of Mars: Uses and Abuses of Classics at the Royal Prussian Cadet-Corps'.](http://wordpress-migration.local/work/2012/02/02/youth-of-sparta-and-of-mars-uses-and-abuses-of-classics-at-the-prussian-cadet-schools-1717-1920/)
+On 12 April 2012, Helen presented a paper at the Classical Association annual conference, University of Exeter, entitled ['Youth of Sparta and of Mars: Uses and Abuses of Classics at the Royal Prussian Cadet-Corps'.](/blog/youth-of-sparta-and-of-mars-uses-and-abuses-of-classics-at-the-prussian-cadet-schools-1717-1920)
 
 
 
@@ -19,4 +19,4 @@ A slightly longer version of this paper was given to the Caius Graduate Arts Soc
 
 
 
-[For more information and to read an abstract, click here.](http://wordpress-migration.local/work/2012/02/02/youth-of-sparta-and-of-mars-uses-and-abuses-of-classics-at-the-prussian-cadet-schools-1717-1920/)
+[For more information and to read an abstract, click here.](/blog/youth-of-sparta-and-of-mars-uses-and-abuses-of-classics-at-the-prussian-cadet-schools-1717-1920)

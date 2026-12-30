@@ -21,4 +21,4 @@ The paper aims to explore in detail the Anglo-German relationships – including
 
 
 
-An article based on this paper has now been published in [*Angermion: Yearbook for Anglo-German Literary Criticism, Intellectual History and Cultural Transfers / Jahrbuch für britisch-deutsche Kulturbeziehungen*](http://wordpress-migration.local/work/2013/10/23/zwischen-freundschaft-und-feindschaft-exploring-relationships-between-pupils-at-the-napolas-and-british-public-schoolboys/) 6, 2013, pp. 101-126.
+An article based on this paper has now been published in [*Angermion: Yearbook for Anglo-German Literary Criticism, Intellectual History and Cultural Transfers / Jahrbuch für britisch-deutsche Kulturbeziehungen*](/blog/zwischen-freundschaft-und-feindschaft-exploring-relationships-between-pupils-at-the-napolas-and-british-public-schoolboys) 6, 2013, pp. 101-126.

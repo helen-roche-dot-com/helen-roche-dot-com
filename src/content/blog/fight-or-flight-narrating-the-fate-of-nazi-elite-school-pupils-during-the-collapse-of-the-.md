@@ -25,4 +25,4 @@ In particular, the paper will examine the ways in which ex-pupils have attempted
 
 
 
-An article based on this paper, entitled ['Surviving *Stunde Null*: Narrating the fate of Nazi elite-school pupils during the collapse of the Third Reich'](http://wordpress-migration.local/work/2015/09/08/surviving-stunde-null-narrating-the-fate-of-nazi-elite-school-pupils-during-the-collapse-of-the-third-reich/), has now been published in *German History* journal, and was awarded the journal's 'Best Article Prize' for 2015.
+An article based on this paper, entitled ['Surviving *Stunde Null*: Narrating the fate of Nazi elite-school pupils during the collapse of the Third Reich'](/blog/surviving-stunde-null-narrating-the-fate-of-nazi-elite-school-pupils-during-the-collapse-of-the-third-reich), has now been published in *German History* journal, and was awarded the journal's 'Best Article Prize' for 2015.

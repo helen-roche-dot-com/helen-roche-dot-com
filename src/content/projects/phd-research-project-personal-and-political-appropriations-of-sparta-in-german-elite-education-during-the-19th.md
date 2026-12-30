@@ -18,7 +18,7 @@ At the Napolas, National-Socialist ideology was frequently used to portray Spart
 
 Through correspondence and conversation with over sixty octogenarian ex-pupils of these schools, and by using contemporary documentary sources, the impact which such Spartan ideology had on Napola-pupils on a personal level has (at least partially) been reconstructed. The project also investigated the ways in which the politicians who founded the Napolas conceived of Sparta as a model for the schools.
 
-A monograph based on this research project, entitled [_Sparta's German Children. The ideal of ancient Sparta in the Royal Prussian Cadet-Corps, 1818-1920, and in National Socialist elite schools (the Napolas), 1933-1945_](http://wordpress-migration.local/work/2012/12/02/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945/)_,_ has now been published by the Classical Press of Wales.
+A monograph based on this research project, entitled [_Sparta's German Children. The ideal of ancient Sparta in the Royal Prussian Cadet-Corps, 1818-1920, and in National Socialist elite schools (the Napolas), 1933-1945_](/blog/spartas-german-children-the-ideal-of-ancient-sparta-in-the-royal-prussian-cadet-corps-1818-1920-and-in-national-socialist-elite-schools-the-napolas-1933-1945)_,_ has now been published by the Classical Press of Wales.
 
 ---
 

@@ -11,4 +11,4 @@ Helen's review of Damian Valdez, [*German Philhellenism: The Pathos of the Histo
 
 
 
-[To read the review in its entirety, click here.](http://wordpress-migration.local/work/2013/03/19/review-of-german-philhellenism-by-damian-valdez/)
+[To read the review in its entirety, click here.](/blog/review-of-german-philhellenism-by-damian-valdez)

@@ -92,7 +92,7 @@ Thus far, *The Third Reich's Elite Schools* has received reviews (all favourable
 
 
 
-[For more information about the research project on which the book is based, click here.](http://wordpress-migration.local/work/2015/08/12/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas/)
+[For more information about the research project on which the book is based, click here.](/blog/second-book-project-the-third-reichs-elite-schools-a-history-of-the-napolas)
 
 
 
