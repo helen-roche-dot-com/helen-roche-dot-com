@@ -109,58 +109,59 @@ const generatedSocialImage = `/og/blog/${post.id}.png`
   ]}
 >
   {(hasSubposts || isSubpost) && activePostNavItem && (
-      <SubpostsHeader
-        slot="subposts-navigation-header"
-        currentPost={post}
-        parentPost={navigation.parent}
-        postNavItems={postNavItems}
-        isSubpost={isSubpost}
-        activePostNavItem={activePostNavItem}
-      />
-    )}
+    <SubpostsHeader
+      slot="subposts-navigation-header"
+      currentPost={post}
+      parentPost={navigation.parent}
+      postNavItems={postNavItems}
+      isSubpost={isSubpost}
+      activePostNavItem={activePostNavItem}
+    />
+  )}
   {headings.length > 1 && <TOCHeader slot="toc-header" headings={headings} />}
 
-
   <header class="post-header">
-    <h1 id="post-title">
-      {post.data.title}
-    </h1>
+    <h1 id="post-title">{post.data.title}</h1>
 
     <PostMetadata {...metadata} variant="full" />
 
     {(post.data.stage || post.data.tags?.length > 0) && (
-        <ul class="post-tags" aria-label="Post tags">
-          {post.data.stage && (
-            <li>
-              <Badge
-                href={`/blog/stages/${post.data.stage}`}
-                variant={getStageVariant(post.data.stage)}
-              >
-                <Icon name={post.data.stage} size="0.75rem" />
-                {post.data.stage}
-              </Badge>
-            </li>
-          )}
-          {post.data.tags.map((tag: string) => (
-            <li>
-              <TaxonomyChip href={`/blog/tags/${tag}`} label={tag} countNoun="post" />
-            </li>
-          ))}
-        </ul>
-      )}
-  </header>
-  
-  {post.data.image && (
-      <Image
-        src={post.data.image}
-        alt={post.data.title}
-        width={1200}
-        height={630}
-        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px"
-        class="post-hero-image"
-        loading="lazy"
-      />
+      <ul class="post-tags" aria-label="Post tags">
+        {post.data.stage && (
+          <li>
+            <Badge
+              href={`/blog/stages/${post.data.stage}`}
+              variant={getStageVariant(post.data.stage)}
+            >
+              <Icon name={post.data.stage} size="0.75rem" />
+              {post.data.stage}
+            </Badge>
+          </li>
+        )}
+        {post.data.tags.map((tag: string) => (
+          <li>
+            <TaxonomyChip
+              href={`/blog/tags/${tag}`}
+              label={tag}
+              countNoun="post"
+            />
+          </li>
+        ))}
+      </ul>
     )}
+  </header>
+
+  {post.data.image && (
+    <Image
+      src={post.data.image}
+      alt={post.data.title}
+      width={1200}
+      height={630}
+      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px"
+      class="post-hero-image"
+      loading="lazy"
+    />
+  )}
 
   <PostNav
     prevPost={navigation.newer}
@@ -169,32 +170,36 @@ const generatedSocialImage = `/og/blog/${post.id}.png`
   />
 
   {post.data.audience && (
-      <aside class="post-audience">
-        <span>Assumed audience:</span> {post.data.audience}
-      </aside>
-    )}
+    <aside class="post-audience">
+      <span>Assumed audience:</span> {post.data.audience}
+    </aside>
+  )}
 
   <SlideOut position="left">
     {tocSections.length > 0 && (
-        <TOCSidebar slot="main" sections={tocSections} currentPostId={currentPostId} />
-      )}
+      <TOCSidebar
+        slot="main"
+        sections={tocSections}
+        currentPostId={currentPostId}
+      />
+    )}
     {headings.length > 0 && <TOCFloat slot="summary" headings={headings} />}
   </SlideOut>
 
   {(hasSubposts || isSubpost) && activePostNavItem && (
-      <SlideOut position="right">
-        <SubpostsSidebar
-          slot="main"
-          postNavItems={postNavItems}
-          activePostNavItem={activePostNavItem}
-        />
-        <SubpostsFloat
-          slot="summary"
-          postNavItems={postNavItems}
-          activePostNavItem={activePostNavItem}
-        />
-      </SlideOut>
-    )}
+    <SlideOut position="right">
+      <SubpostsSidebar
+        slot="main"
+        postNavItems={postNavItems}
+        activePostNavItem={activePostNavItem}
+      />
+      <SubpostsFloat
+        slot="summary"
+        postNavItems={postNavItems}
+        activePostNavItem={activePostNavItem}
+      />
+    </SlideOut>
+  )}
 
   <article>
     <prose-content>
