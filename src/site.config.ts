@@ -44,21 +44,21 @@ export const SITE: SiteConfig = {
   prerender: true,
   npmCDN: "https://cdn.jsdelivr.net/npm",
 
-  license: {
-    label: "CC-BY-4.0",
-    href: "https://creativecommons.org/licenses/by/4.0/",
-  },
+  // license: {
+  //   label: "CC-BY-4.0",
+  //   href: "https://creativecommons.org/licenses/by/4.0/",
+  // },
 }
 
 export const PROFILE: ProfileConfig = {
   name: SITE.title,
   tagline: "Professor of Modern European Cultural History",
   /* email: "hi@mychiffonn.com", */
-  location: "Durham University",
+  // location: "Durham University",
   // pronouns: "they/them",
   links: {
     /*  github: "https://github.com/mychiffonn",*/
-    website: "https://helenroche.com/",
+    website: "https://archivetales.com/",
   },
   highlightLinks: ["github"],
   linksPlacement: {
@@ -75,7 +75,7 @@ export const NAV_LINKS: LinkConfig[] = [
   { href: "/research", label: "Research" },
   { href: "/outreach", label: "Outreach" },
   { href: "/news", label: "News" },
-  { href: "/blog", label: "Blog" },
+  // { href: "/blog", label: "Blog" },
 ]
 
 export const NAVIGATION: LinkConfig[] = NAV_LINKS.map(({ href, label }) => ({
