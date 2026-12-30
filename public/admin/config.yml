@@ -1,0 +1,19 @@
+backend:
+  name: github
+  repo: helen-roche-dot-com/helen-roche-dot-com.github.io
+  branch: main
+
+media_folder: public/images
+public_folder: /images
+
+collections:
+  - name: pages
+    label: Pages
+    files:
+      - name: home
+        label: Homepage
+        file: src/content/about.md
+        fields:
+          - label: Biography
+            name: body
+            widget: markdown
